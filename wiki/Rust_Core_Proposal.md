@@ -94,6 +94,8 @@ On 2026-10-19, `CaptainLach` clarified that his `dodo-bindgen` project uses `Den
 
 `CaptainLach`'s plan for `dodo-bindgen` is to replace the `-rust-ir` crate and source code parsing with a uniffi-like approach, where macros generate symbols in the binary that can be extracted and parsed to produce usable code. That is a design decision, not a cleanup, and it is the one place in this capture where someone states what they intend to build and why.
 
+On 2026-11-27 in `#general` `paula` asked whether anyone had done work related to Deno FFI and C++ libraries. On 2026-11-28 `CaptainLach` answered that he uses dodo-bindgen for a Rust project that communicates with C++ libraries using cxx. `paula` replied the same day that she had ended up not having to deal with C at all, because what she wanted was Qt, and pointed to [`rcalixte/libqt6c`](https://github.com/rcalixte/libqt6c), a C binding for Qt 6.[^5] That is the first recorded case in this wiki of dodo-bindgen being used against C++ libraries rather than a Rust-only native library, and the libqt6c pointer is a reminder that a C binding can remove the C++ layer entirely for a Qt consumer.
+
 ## Where it stands
 
 A prototype (`dodo-x`) exists and is public, an extensions SDK CLI works, extensions load into memory as of 2026-10-21 but cannot yet talk to user code, and `dodo-bindgen` exists with a stated design. The core language question that the earlier thread left open was settled by `andy` prototyping in Zig with an eventual move to Rust, which is a plan rather than a decision anyone else endorsed.
@@ -128,3 +130,5 @@ Nobody has reviewed the `dodo-x` prototype, and the group has not convened to co
 [^3]: [`are-we-dodo-yet/dodo-bindgen`](https://github.com/are-we-dodo-yet/dodo-bindgen), released on 2026-10-18.
 
 [^4]: [`origine-js/origine`](https://github.com/origine-js/origine), noted by `Cyan` on 2026-10-18 as his personal runtime.
+
+[^5]: [`rcalixte/libqt6c`](https://github.com/rcalixte/libqt6c), read through the GitHub API on 2026-11-29: public, primary language C, described "Qt 6 for C", 112 stars, last pushed 2026-11-22.
