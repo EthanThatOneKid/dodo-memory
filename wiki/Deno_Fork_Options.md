@@ -86,6 +86,10 @@ On 2026-11-11 `SpaceMonkey` shared a Reddit post about Dodo in `#general`; a rep
 
 `SpaceMonkey` then added his own assessment in the same thread: OpenDeno had only two commits and was failing its CI checks, so he was "not too worried", and proposed trying to win its authors over to Dodo and get them to abandon their fork in favour of Dodo. `netop://ウィビ` answered that Dodo's CI was not passing either — the record on pull request 17 that day was 23 checks failing; see [CI and release cadence](CI_and_Release_Cadence.md) — and took the opposite view: "I think there should be MORE forks tbh. May the best one win." The commit and CI counts are the participants' claims as of 2026-11-11, not checked here.
 
+## Another fork: de-runtime
+
+On 2026-11-29 `netop://ウィビ` shared in `#general` a new fork, "similar to Ende": [ruihe774/de-runtime](https://github.com/ruihe774/de-runtime). Its repository description, read through the GitHub API on 2026-11-30, is "A small, fast JavaScript/TypeScript runtime: the core of Deno (the Deno.* API, Web APIs and the permission system) without the cloud and tooling parts." The API read the same day shows the repository created 2026-11-28, with 1 star and 6 open issues, and, like Ende, not marked as a fork on GitHub.[^2] `daniellacosse` answered, "something something imitation and flattery?" and `netop://ウィビ` replied, "Will be interesting to see the direction of it." Nothing in the capture says whether the group looked at it further.
+
 ## Open questions
 
 - Whether the compatibility fork is a separate project or a configuration of Ende, now that a plugin ecosystem is on the table. See [Runtime architecture proposals](Runtime_Architecture_Proposals.md).
@@ -95,6 +99,8 @@ On 2026-11-11 `SpaceMonkey` shared a Reddit post about Dodo in `#general`; a rep
 ## Sources
 
 [^1]: GitHub API, read 2026-11-07: `stevefan1999-personal/den` (created 2023-04-08, Rust, 17 stars, last pushed 2026-09-25).
+
+[^2]: GitHub API, read 2026-11-30: `ruihe774/de-runtime` (created 2026-11-28, 1 star, 6 open issues, `fork: false`).
 
 ## Related
 

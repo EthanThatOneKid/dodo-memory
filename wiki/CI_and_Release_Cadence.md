@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: CI and release cadence
-schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, and 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8.
+schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8, and a 2026-11-29 #brainstorm note on pull request 50 redoing the op-context fix.
 wazoo:source: dodo
 wiki:priority: medium
 ---
@@ -70,6 +70,10 @@ In Discord `SpaceMonkey` said the pull request "includes the complete eMudhra fi
 
 `CaptainLach` answered that Dodo already had no references to eMudhra, and that its implementation is "even more complete that upstream deno implementation." On the `aws-lc` side he doubted the update would pass tests in its current implementation, and said the group should merge the updates first: pull request 20. He also said he will look into [denoland/deno#37026](https://github.com/denoland/deno/pull/37026) — the op-context fix the pull request cherry-picks — adding, "it seems very wrong that there is an UAF in safe code?.."
 
+## Pull request 50: the op-context fix redone (2026-11-29)
+
+On 2026-11-29 in `#brainstorm` `CaptainLach` said he had redone the fix properly: [`are-we-dodo-yet/dodo` pull request 50, "fix(core): keep op contexts alive until the isolate is disposed"](https://github.com/are-we-dodo-yet/dodo/pull/50). The pull request body says its effect is the same as [denoland/deno#37026](https://github.com/denoland/deno/pull/37026), "but the implementation is much better WRT correctness, with this implementation safe code can't cause memory safety issues unlike what was done upstream." In Discord he added that with the redo there is no risk of deno core misuse and no need for the 10-second waiting hack. The pull request, read through the GitHub API on 2026-11-30, is open, not a draft, one commit, 8 files, +95/−3, created 2026-11-29T06:43:41Z by `CertainLach`.[^2] Whether it replaces the cherry-pick of the same fix in pull request 39 is not recorded here.
+
 ## Self-hosted runners and a dispatch system (2026-11-19)
 
 On 2026-11-19 `SpaceMonkey` said in `#brainstorm`, replying to `daniellacosse`, that an addition could not really be considered until it passes the respective tests, and that he was closing the gap on tests, expecting something stable the next day. He was also writing a self-hosted runner dispatching system to keep jobs moving on the most powerful runner available first: GitHub's Mac runner limitations had almost required the use of self-hosted runners, which he called the first bottleneck. See [Sandboxed extension boundary](Sandboxed_Extension_Boundary.md) for the permissions work he mentioned in the same message.
@@ -89,3 +93,5 @@ Nothing was decided for Dodo. Ende's numbers are a single before-and-after on a 
 ## Sources
 
 [^1]: [`are-we-dodo-yet/dodo` pull request 39](https://github.com/are-we-dodo-yet/dodo/pull/39), "chore: sync upstream Deno v2.9.8", read through the GitHub API on 2026-11-25: draft, open, created 2026-11-24T15:39:17Z by `nightness`, 3 commits, 14 files, +309/−42.
+
+[^2]: [`are-we-dodo-yet/dodo` pull request 50](https://github.com/are-we-dodo-yet/dodo/pull/50), "fix(core): keep op contexts alive until the isolate is disposed", read through the GitHub API on 2026-11-30: open, not a draft, created 2026-11-29T06:43:41Z by `CertainLach`, 1 commit, 8 files, +95/−3.

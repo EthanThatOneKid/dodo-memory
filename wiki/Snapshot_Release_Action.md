@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Snapshot release action
-schema:description: "daniellacosse's 2026-11-22 #propose thread on a manually-run snapshot release action for Dodo: separate the TypeScript that builds and signs the binary, build signed dated snapshots as GitHub releases named 'Dodo Snapshot <date> <ref>', and a possible install script."
+schema:description: "daniellacosse's 2026-11-22 #propose thread on a manually-run snapshot release action for Dodo: separate the TypeScript that builds and signs the binary, build signed dated snapshots as GitHub releases named 'Dodo Snapshot <date> <ref>', and a possible install script; plus a 2026-11-29 #general note that binary publishing is waiting on his laptop's return."
 wazoo:source: dodo
 wazoo:thread: "1573872541154418782"
 wiki:priority: medium
@@ -30,6 +30,10 @@ He added that he could also hack together a rudimentary "install" script that pu
 ## Build targets: macOS Intel?
 
 On 2026-11-22 `SpaceMonkey` asked whether to discontinue macOS Intel builds early, saying GitHub ends them in the fall of 2027 and Rosetta will be effectively dead by then. He said he will do this soon for the Deno fork for Denext, that Intel builds are the slowest even with self-hosted runners, and that he has an Intel Mac, although half of it is a UTM Windows x64 runner. `daniellacosse` answered on 2026-11-23 that in the name of continuity the group should keep the same targets for now. The GitHub and Rosetta dates are `SpaceMonkey`'s claims, not verified here.
+
+## Binary publishing, still waiting on his laptop (2026-11-29)
+
+On 2026-11-29 in `#general` `daniellacosse` said he had "been pleased to see steam picking up on Dodo as well" and that he hoped to get his laptop back "in the next couple of days so I can get the binary publishing finally." No date was given for the laptop's return, and the capture does not say what else is blocking the publishing beyond that.
 
 ## Where it stands
 

@@ -99,6 +99,10 @@ The roadmap page lists planned work in four sections: Security (per-module permi
 
 The changelog page's latest entry is `v2026.11.10`, matching the release recorded above, with earlier entries running back to `v2026.10.14`, which notes that Ende was forked from Deno 2.9.7.
 
+## Extensions work, and a next release coming (2026-11-29)
+
+On 2026-11-29 `netop://ウィビ` said in `#general` that he had "been doing a lot of extensions work over the past week or so" and that "next Ende release is gonna be something." No release date or version was named in the capture.
+
 ## Security notes raised in the channel
 
 `Summer`, on 2026-10-27, told `netop://ウィビ` that a repository setting, shown in a screenshot that is not in the capture, needed to be enabled for Ende to accept security reports. He first said it apparently costs money, then that the setting was only complaining because of the organization's one private repository. `Summer` also described two behaviors of Deno's permission model as intentional rather than reportable: `--allow-read` and `--allow-write` scoped to a folder do not restrict where symlinks inside it lead, and the `DENO_PERMISSION_BROKER_PATH` mechanism returns only a yes or no rather than a file descriptor, which `Summer` called open to a time-of-check-to-time-of-use race. `Summer` suggested enforcing the boundary with Landlock on Linux. These are `Summer`'s own claims and were not checked here. `Summer` raised the same points again in `#general` on 2026-11-08, and `SpaceMonkey` answered with fixes queued for his own Deno fork; see [Deno permission-model security](Deno_Permission_Model_Security.md). See [Per-package permissions](Per_Package_Permissions.md) for the group's wider permission discussion.
