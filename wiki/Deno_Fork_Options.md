@@ -90,6 +90,8 @@ On 2026-11-11 `SpaceMonkey` shared a Reddit post about Dodo in `#general`; a rep
 
 On 2026-11-29 `netop://ウィビ` shared in `#general` a new fork, "similar to Ende": [ruihe774/de-runtime](https://github.com/ruihe774/de-runtime). Its repository description, read through the GitHub API on 2026-11-30, is "A small, fast JavaScript/TypeScript runtime: the core of Deno (the Deno.* API, Web APIs and the permission system) without the cloud and tooling parts." The API read the same day shows the repository created 2026-11-28, with 1 star and 6 open issues, and, like Ende, not marked as a fork on GitHub.[^2] `daniellacosse` answered, "something something imitation and flattery?" and `netop://ウィビ` replied, "Will be interesting to see the direction of it." Nothing in the capture says whether the group looked at it further.
 
+Later the same evening (2026-11-29, 23:00–23:07 UTC) the thread continued in `#general`, and the first reactions were skeptical. `𐑛𐑦𐑕𐑣𐑸𐑯𐑦 | 最不調和の伝播者 | 異議の元素` said the removal of `test` and `bench` is a deal breaker for him, and added that a lack of FFI might also be a deal breaker for someone else. `netop://ウィビ` called it a toy fork and wondered whether its creator is targeting embedded or some other constrained environment. `CaptainLach` asked why the fork keeps the transpiler at all, when `deno compile` plus `denort` already cover that job. Those are the participants' first impressions, not a review of the code.
+
 ## Open questions
 
 - Whether the compatibility fork is a separate project or a configuration of Ende, now that a plugin ecosystem is on the table. See [Runtime architecture proposals](Runtime_Architecture_Proposals.md).

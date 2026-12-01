@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: CI and release cadence
-schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8, and a 2026-11-29 #brainstorm note on pull request 50 redoing the op-context fix.
+schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8, a 2026-11-29 #brainstorm note on pull request 50 redoing the op-context fix, and a 2026-11-30 #brainstorm reaction to it.
 wazoo:source: dodo
 wiki:priority: medium
 ---
@@ -73,6 +73,8 @@ In Discord `SpaceMonkey` said the pull request "includes the complete eMudhra fi
 ## Pull request 50: the op-context fix redone (2026-11-29)
 
 On 2026-11-29 in `#brainstorm` `CaptainLach` said he had redone the fix properly: [`are-we-dodo-yet/dodo` pull request 50, "fix(core): keep op contexts alive until the isolate is disposed"](https://github.com/are-we-dodo-yet/dodo/pull/50). The pull request body says its effect is the same as [denoland/deno#37026](https://github.com/denoland/deno/pull/37026), "but the implementation is much better WRT correctness, with this implementation safe code can't cause memory safety issues unlike what was done upstream." In Discord he added that with the redo there is no risk of deno core misuse and no need for the 10-second waiting hack. The pull request, read through the GitHub API on 2026-11-30, is open, not a draft, one commit, 8 files, +95/−3, created 2026-11-29T06:43:41Z by `CertainLach`.[^2] Whether it replaces the cherry-pick of the same fix in pull request 39 is not recorded here.
+
+On 2026-11-30 in `#brainstorm` `SpaceMonkey` replied to the redo: "Nice work! Even though Claude fixed this in Denext-Deno, after I asked it to check if Denext had this fixed already... It said yes, but yours is a better solution." That is his comparison of the two fixes, not checked here.
 
 ## Self-hosted runners and a dispatch system (2026-11-19)
 

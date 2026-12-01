@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno Desktop and Laufey
-schema:description: The 2026-10-16 to 2026-11-24 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, and Denext's work against the triage board.
+schema:description: The 2026-10-16 to 2026-11-30 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, and CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate.
 wazoo:source: dodo
 wiki:priority: low
 ---
@@ -54,15 +54,27 @@ The same day `daniellacosse` asked whether anything in Denext lines up with the 
 
 Those are `SpaceMonkey`'s accounts of his own fork, not checked here. See [Dodo project roadmap](Project_Roadmap.md) for the board discussion the same day.
 
+## SpaceIDE, and the CEF-versus-native-webview debate (2026-11-30)
+
+On 2026-11-30 in `#general` `CaptainLach` posted a screenshot of his Dodo desktop app launching in 200ms instead of 4s — the snapshot work in [V8 snapshots in deno compile](V8_Snapshots_in_Deno_Compile.md) — and, asked what IDE was in the screenshot, answered that it is his own: [SpaceIDE](https://github.com/CertainLach/SpaceIDE), an IDE with realtime collaboration that he said took him 9 years. It was originally intended for the browser — he said he liked having his code in a browser tab and loved Cloud9 for that until it was bought by AWS — but now it also builds with CEF, and the desktop app in the screenshot is its desktop port, which he said is not complete yet.
+
+`Tadda` answered that he is not a fan of CEF or the V8 engine, and that in his own projects using Deno Desktop he only uses native webviews and QuickJS, adding that he hopes to be able to use Dodo soon. `CaptainLach` replied that on Linux the "native webview" is WebkitGTK, which he said is not competing with others in standard compliance and is not really native on KDE, citing its widgets, accent color and dark-light detection, and lack of a global menu — so he personally prefers CEF until Gecko arrives. `Tadda` answered that he finds the amount of RAM and disk space used just to run and keep even a simple, basic application installed to be absurd.
+
+The thread then turned to which engines Laufey can use. `𐑛𐑦𐑕𐑣𐑸𐑯𐑦 | 最不調和の伝播者 | 異議の元素` asked whether the WebkitGTK situation is a GNOME thing, noting KDE apps seem to use QtWebEngine (a Chromium wrapper) instead. `CaptainLach` said he does not think Laufey supports QtWebEngine, and `Tadda` said Laufey does not integrate with QtWebEngine because it is not a dependency that is always present in Linux distributions. `CaptainLach` answered that neither is WebkitGTK; `Tadda` replied that, given the nature of Linux distributions, WebkitGTK is much more common and straightforward for it to be there, though it is not present in a basic Linux installation. `CaptainLach` said his own installation is far from basic but has no WebkitGTK, despite GTK being present for Firefox and a couple of other programs, and that he uses NixOS, so there is no impure GTK dependency anyway and CEF is not any worse. He uses KDE, which `Tadda` had asked about.
+
+A small correction closed the thread: `Tadda` said it had triggered him that `CaptainLach` said Firefox uses WebKitGTK, which he did not think is true — he believes Firefox uses Gecko, and on macOS uses WebKit because Apple mandates it. `CaptainLach` clarified he had said Firefox uses GTK, but not WebkitGTK, and that on macOS Firefox still uses Gecko, with only iOS using WebKit. `Tadda` apologized for being imprecise. Those are the participants' claims about the engines, not checked here.
+
 ## Open questions
 
 - Whether Dodo keeps Laufey, forks it, or moves to `wry`.
+- Whether Dodo desktop apps use CEF or native webviews, and whether Laufey gains QtWebEngine support.
 - Whether a CLA is adopted, and whether Deno's pull requests can be applied given its CLA.
 - Whether `Tadda`'s fixes land in Laufey, Deno, or Dodo.
 
 ## Related
 
 - [Dodo project roadmap](Project_Roadmap.md): Deno Desktop and Mobile as a far goal.
+- [V8 snapshots in deno compile](V8_Snapshots_in_Deno_Compile.md): the snapshot work that cut the desktop app's launch from 4s to 200ms.
 - [Killer App Framework](Killer_App_Framework.md): the other place `SpaceMonkey`'s framework project appears.
 - [Dodo's identity and the economic reality](Dodo_Identity_and_Economics.md): the earlier discussion of replacing Laufey's backends with `wry`.
 - [Deno permission-model security](Deno_Permission_Model_Security.md): the #general thread behind the three linked upstream issues.
