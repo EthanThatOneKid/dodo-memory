@@ -51,7 +51,7 @@ An MIT runtime that nobody will develop is not dead code, it is an unowned one. 
 
 ## Related Technical Discussions
 
-Discussions have explored various technical aspects relevant to Deno and its future, including the potential of [WebGPU and LLM Performance](WebGPU_and_LLM_Performance.md), the characteristics of the [Porffor JavaScript Engine](Porffor_JavaScript_Engine.md), and different [File System APIs for Deno](File_System_APIs_for_Deno.md).
+Discussions have explored various technical aspects relevant to Deno and its future, including the potential of [WebGPU and LLM Performance](WebGPU_and_LLM_Performance.md), the characteristics of the [Porffor JavaScript Engine](Porffor_JavaScript_Engine.md), different [File System APIs for Deno](File_System_APIs_for_Deno.md), and the [deno2shell report](Deno_Permission_Model_Security.md) of an unpatched sandbox escape in Deno 2.8.3 to 2.9.8, published 2026-12-01.
 
 ## Sources
 

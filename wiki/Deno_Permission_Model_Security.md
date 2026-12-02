@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno permission-model security
-schema:description: The 2026-11-08 #general thread in which Summer argued Deno's permission flags carry undocumented footguns, SpaceMonkey answered with a kernel-enforcement plan for his Denext fork of Deno, and Summer pointed to three upstream Deno issues; plus a 2026-11-24 #brainstorm note assigning the openRoot and permission-broker work to SpaceMonkey.
+schema:description: The 2026-11-08 #general thread in which Summer argued Deno's permission flags carry undocumented footguns, SpaceMonkey answered with a kernel-enforcement plan for his Denext fork of Deno, and Summer pointed to three upstream Deno issues; plus a 2026-11-24 #brainstorm note assigning the openRoot and permission-broker work to SpaceMonkey, and the 2026-12-01 deno2shell report of an unpatched sandbox escape in Deno 2.8.3 to 2.9.8 with the group's first reading of whether it reaches Ende.
 wazoo:source: dodo
 wiki:priority: medium
 ---
@@ -73,6 +73,18 @@ This thread repeats, with a respondent, the points `Summer` first raised in `#en
 
 On 2026-11-24 in `#brainstorm` `daniellacosse` said it sounds like the group can start with `openRoot` and the permission broker, and that he would assign those to `SpaceMonkey`. `SpaceMonkey` agreed: "That works 🙂". `SpaceMonkey` added that `Summer`'s suggestions regarding permissions are still experimental and need testing. That is the first assignment of the two items `Summer` linked on 2026-11-08 — the traversal-resistant file APIs discussion and the fd-returning broker — to a person; see [Deno Desktop and Laufey](Deno_Desktop_and_Laufey.md) for the Denext work `SpaceMonkey` was already doing against the triage board the same day.
 
+## deno2shell: an unpatched sandbox escape (2026-12-01)
+
+On 2026-12-01 in `#general` `CaptainLach` shared [deno2shell](https://opensec.in/blog/deno2shell), a post by OpenSec published the same day. The post's claims, read here on 2026-12-02, are:[^6]
+
+- A JavaScript file holding no permissions can make Deno run a shell command: the post rates it critical, CVSS 9.3, and says it is unpatched in Deno 2.8.3 to 2.9.8, with no fixed release yet.
+- There are two escapes with separate root causes, plus a third bug: a double free in Deno's own HTTP/1.1 server path, added in 2.8.3, in which two response objects end up owning the same native state; a use-after-free on a native stream handle, which the post calls a regression of CVE-2024-27934 — fixed in Deno 1.40.3, no longer holding since 2.9.0; and a file read with no `--allow-read` of any file the Deno user can read.
+- The root cause in both escapes is where Deno hands a JavaScript object a raw pointer into Rust memory, past what the compiler can check: the post calls those seams "a few hundred lines" and says the sandbox is only as strong as them.
+- OpenSec says it reported both escapes, the file read, and three related findings to the Deno team on 2026-11-20 through GitHub Security Advisories, and had no reply since — no acknowledgement, no triage, no questions — and that earlier vulnerabilities it reported on 2026-09-18 are also still unacknowledged. Its advice until a fix ships is to treat the permission flags as a convenience, not a boundary, and to run untrusted Deno code behind its own user, container, or microVM.
+- The post also says no human wrote the exploits: its white-box harness Antara "read Deno's source, found both escapes and the file read, and built each exploit by itself." That is the post's own claim about its method, not a check run here.
+
+`CaptainLach` said he had found two of the three problems the post describes, and added: "Node support strikes again, this is in their libuv compat". `daniellacosse` replied that he believed that means Ende is ok. `CaptainLach` answered that Deno itself added the relevant code to the core, that the changes were introduced in Node-compatibility-related commits, and that from a first glance both affect Ende too — he did not say which of the three problems he had not found. `netop://ウィビ` replied "That remains to be seen," and said he was publishing a release that day anyway, and that the extensions work he had done over the past week had meant exploring security holes. Whether Ende is affected is unresolved in the capture; see [Ende](Ende_Runtime.md) for the release that followed.
+
 ## Where it stands
 
 Nothing was decided upstream and nothing was filed by the group: the three linked items are existing Deno issues and a discussion, pointed to rather than created. `SpaceMonkey`'s kernel-enforcement plan is his own fork's roadmap. The open questions the thread leaves are the ones `Summer` raised: whether a worker can ever get a safely reduced permission set without a way to enumerate the permission categories, and whether the net allow/deny behavior with proxies is documented anywhere.
@@ -96,3 +108,5 @@ Nothing was decided upstream and nothing was filed by the group: the three linke
 [^4]: [denoland/deno issues #36861](https://github.com/denoland/deno/issues/36861), “Desktop: Allow verifying sender of messages over desktop bindings for security”: title read 2026-11-09; the body quotes Electron checklist item 17.
 
 [^5]: [denoland/deno issues #36860](https://github.com/denoland/deno/issues/36860), “Desktop: Expose an equivielent of 'will-navigate' event with `preventDefault` support for security”: title read 2026-11-09; the body quotes Electron checklist item 13. The “equivielent” spelling is the issue's own.
+
+[^6]: [deno2shell: secure-by-default Deno, one script from a shell](https://opensec.in/blog/deno2shell), OpenSec, published 2026-12-01, read 2026-12-02: CVSS 9.3, unpatched in Deno 2.8.3 to 2.9.8, the two escapes and the file read, the 2026-11-20 disclosure, and the isolation advice, as summarized above. The post publishes impact without exploit code.

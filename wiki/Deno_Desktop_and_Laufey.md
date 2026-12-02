@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno Desktop and Laufey
-schema:description: The 2026-10-16 to 2026-11-30 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, and CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate.
+schema:description: The 2026-10-16 to 2026-12-01 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate, and his unreviewed Laufey fixes including tray icons.
 wazoo:source: dodo
 wiki:priority: low
 ---
@@ -64,6 +64,12 @@ The thread then turned to which engines Laufey can use. `𐑛𐑦𐑕𐑣𐑸�
 
 A small correction closed the thread: `Tadda` said it had triggered him that `CaptainLach` said Firefox uses WebKitGTK, which he did not think is true — he believes Firefox uses Gecko, and on macOS uses WebKit because Apple mandates it. `CaptainLach` clarified he had said Firefox uses GTK, but not WebkitGTK, and that on macOS Firefox still uses Gecko, with only iOS using WebKit. `Tadda` apologized for being imprecise. Those are the participants' claims about the engines, not checked here.
 
+## Unreviewed Laufey fixes, and tray icons (2026-12-01)
+
+On 2026-12-01 in `#general` `CaptainLach` said he was pushing changes to Laufey without review to make it faster: most were workarounds for Laufey bugs on the Deno side, and some were low-hanging fruit, such as tray icons not being configurable on Linux — on Windows too, he said, but he had no Windows machine to test those changes on. He linked [littledivy/laufey issue #104](https://github.com/littledivy/laufey/issues/104).[^6]
+
+The issue, read 2026-12-02, is Windows-specific: filed by `bakasmarius` on 2026-10-03 and still open, it reports that on Windows 11 with Laufey 0.7.0 a menu item's `icon` (and `checked`/`tooltip`) renders in application and context menus but not in the tray menu, because `tray_win.cc`'s `BuildWinMenuFromValue()` never reads those fields. The Linux half of `CaptainLach`'s claim — tray icons not configurable there — is his own, and the capture does not say whether a fix for either platform landed.
+
 ## Open questions
 
 - Whether Dodo keeps Laufey, forks it, or moves to `wry`.
@@ -91,3 +97,5 @@ A small correction closed the thread: `Tadda` said it had triggered him that `Ca
 [^4]: [Content Blockers: First Look, WebKit](https://webkit.org/blog/3476/content-blockers-first-look/): the WebKit content-blocker approach `Summer` pointed to on 2026-10-31.
 
 [^5]: The three upstream items `Summer` linked on 2026-11-08: [denoland/deno discussions #36651](https://github.com/denoland/deno/discussions/36651), [issues #36861](https://github.com/denoland/deno/issues/36861), [issues #36860](https://github.com/denoland/deno/issues/36860). Titles read 2026-11-09; their open/closed state was not checked.
+
+[^6]: [littledivy/laufey issues #104](https://github.com/littledivy/laufey/issues/104), "MenuItem.icon / checked / tooltip are ignored by the Windows tray menu (tray_win.cc)": title, body, and open state read 2026-12-02; filed 2026-10-03 by `bakasmarius`.
