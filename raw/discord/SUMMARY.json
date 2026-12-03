@@ -1,11 +1,11 @@
 {
   "status": "OK",
   "connector": "discord",
-  "fetched": 20,
+  "fetched": 6,
   "ingested": 0,
   "skipped_by_appraisal": 0,
-  "actionable_candidates": 20,
-  "cursor": "1577852726573011115",
-  "lastRun": "2026-12-03T13:02:40Z",
-  "captures": 111
+  "actionable_candidates": 6,
+  "cursor": "1577741991666520149",
+  "lastRun": "2026-12-03T13:02:45Z",
+  "captures": 112
 }
