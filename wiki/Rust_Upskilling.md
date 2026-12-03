@@ -68,6 +68,8 @@ The advice on where growth actually happens is the same as the group's earlier p
 
 On 2026-10-14 (UTC) `andy` opened a `#rust-resources` channel with tips for writing Rust: use `bacon`, a background code checker he called pretty rad, and watch the "No Boilerplate" video series on Rust, which he said helps less with how to write Rust than with how to think in a Rusty way. `CaptainLach` added `clippy`, the built-in linter, whose diagnostics he said teach code quality and idiom. These are recommendations from two participants, not material the group has adopted. The channel was first captured on 2026-10-29 and holds these four messages.
 
+On 2026-12-02 `netop://ウィビ` added to the channel in light of the recent Deno CVEs: a SKILL, generated with Claude from Canonical's [Rust best practices book](https://canonical.github.io/rust-best-practices/), shared as an attached `message.txt`. `daniellacosse` had pointed him to the channel earlier that day in `#general`, after `netop://ウィビ` suggested finding a collection of Rust best practices and applying it to the Rust side; see [Deno permission-model security](Deno_Permission_Model_Security.md). The SKILL file itself was not read here — only the message announcing it and the book it was drawn from.
+
 ## Where it stands
 
 No hackathon was scheduled, no concept list was written, no skill register was created, and nobody was assigned anything. `w` also said plainly what the project does not have: someone to say "Sandeep, please do X". The learning question is answered in the thread and unowned, which is the same state as most of what the group has discussed.

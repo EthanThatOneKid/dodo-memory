@@ -49,13 +49,13 @@ That is a different shape from the cloud product the thread rejected in October:
 
 ## Where it stands
 
-No cloud product, no foundation, no sponsor, and no bounty program. The one decision the thread contains is the rejection of the cloud route, which `davey` accepted. Open Collective is the option everyone agreed is easiest and nobody has set up. The corporate list exists in the server rather than in this capture, and the outreach has not started because `daniellacosse` judged the project not ready. `CaptainLach`'s self-hosted platform exists and is in closed alpha, but it is not a funding route — he said he is not planning to monetize it.
+No cloud product, no foundation, no sponsor, and no bounty program. The one decision the thread contains is the rejection of the cloud route, which `davey` accepted. Open Collective is the option everyone agreed is easiest; the group applied on 2026-11-23 and was approved, reported 2026-12-03 UTC — see [Formalizing the community](Formalizing_the_Community.md). The corporate list exists in the server rather than in this capture, and the outreach has not started because `daniellacosse` judged the project not ready. `CaptainLach`'s self-hosted platform exists and is in closed alpha, but it is not a funding route — he said he is not planning to monetize it.
 
 The structural point is worth separating from the funding question: the group's concern is a fork with one maintainer, and every route discussed here either requires more project to sell or more trust than the project has. Nothing in the thread addresses what happens to the fork if the person who is building it stops.
 
 ## Open questions
 
-- Whether an Open Collective is created, on who creates it.
+- Who administers the Open Collective, now that the application was approved.
 - Whether the corporate outreach happens, and whether a company that already has a Deno integration is a better prospect than one that does not.
 - Whether bounties are used, given they are most useful early and there is no money yet.
 - Whether a fork with a single maintainer is acceptable at all, which is the question `davey` opened with and the thread did not answer.

@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Formalizing the community
-schema:description: "The 2026-11-19 #propose thread on giving the Deno Core Working Group a formal structure: Ethan's four options, lishaduck's OpenCollective counter, the Open Collective admin question, the question of whether to apply for Open Collective or wait, the poll planned after Fri Nov 20, 5pm PT, and daniellacosse's application to Open Collective on 2026-11-23."
+schema:description: "The 2026-11-19 #propose thread on giving the Deno Core Working Group a formal structure: Ethan's four options, lishaduck's OpenCollective counter, the Open Collective admin question, the question of whether to apply for Open Collective or wait, the poll planned after Fri Nov 20, 5pm PT, daniellacosse's application to Open Collective on 2026-11-23, and the approval reported 2026-12-03 UTC."
 wazoo:source: dodo
 wazoo:thread: "1572787160032084020"
 wiki:priority: high
@@ -48,9 +48,13 @@ On 2026-11-23 `daniellacosse` said in the thread, "Applied to OSC!" (15:26:12Z),
 
 Later that evening (23:00-23:05 UTC) `Ethan:Print"Ethan";:GoTo Ethan` replied in the thread, "This is huge! Thanks for moving this proposal forward 🔥", and `daniellacosse` answered, "Thank you for the push forward!!"
 
+## Approved by Open Collective
+
+On 2026-12-03T01:02:47Z `daniellacosse` said in `#general`: "There is some good news - it doesn't look like much yet, but we were approved by Open Collective!" He linked the collective, [The Dodo Collective](https://opencollective.com/are-we-dodo-yet), and said he would dress it up a bit and post it to channel `1558888988398583978`. The admin question — who the group is comfortable with as admins — is still open, and no decision on it is in the capture.
+
 ## Where it stands
 
-No option was chosen in the capture, and no poll result is in it. The thread was still open at the end of the capture (2026-11-23T23:05:32Z), with the poll due after Fri Nov 20, 5pm PT. The Open Collective application is filed, with no reply recorded; `daniellacosse` said he will report back when he hears. No decision on Open Collective admins is recorded in the capture. The W3C community group option is back on the table as a complement to Open Collective, not a replacement, with showing up to W3C meetings as the suggested first step. The governance question it raises — who has authority to decide — was already open in [Foundation outreach and Bart's reply](Foundation_Outreach.md), and the funding side is in [Sustaining the fork](Fork_Sustainability.md).
+No option was chosen in the capture, and no poll result is in it. The thread was still open at the end of the capture (2026-11-23T23:05:32Z), with the poll due after Fri Nov 20, 5pm PT. The Open Collective application was approved, reported 2026-12-03 UTC; `daniellacosse` said he would post about it to channel `1558888988398583978`. No decision on Open Collective admins is recorded in the capture. The W3C community group option is back on the table as a complement to Open Collective, not a replacement, with showing up to W3C meetings as the suggested first step. The governance question it raises — who has authority to decide — was already open in [Foundation outreach and Bart's reply](Foundation_Outreach.md), and the funding side is in [Sustaining the fork](Fork_Sustainability.md).
 
 ## Related
 
