@@ -8,7 +8,7 @@ wiki:priority: medium
 
 # Captures
 
-Everything in this memory is derived from the 117 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
+Everything in this memory is derived from the 118 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
 
 The repository is public, so these files are readable in place. The same files are also served verbatim by this site under the repository's `raw/` path, so the evidence travels with the pages that cite it.
 
@@ -128,6 +128,7 @@ The repository is public, so these files are readable in place. The same files a
 - [Discord #general — 2026-12-02](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-02_dcwg-general.md): Append-only capture of #general from 2026-12-02T08:36:11Z to 2026-12-03T01:03:25Z, pulled from the Discord REST API. 20 messages, 4 participants.
 - [Discord #rust-resources — 2026-12-02](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-02_dcwg-rust-resources.md): Append-only capture of #rust-resources from 2026-12-02T21:12:52Z to 2026-12-02T21:14:26Z, pulled from the Discord REST API. 2 messages, 1 participants.
 - [Discord #general — 2026-12-03](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-03_dcwg-general.md): Append-only capture of #general from 2026-12-03T15:33:32Z to 2026-12-03T18:21:17Z, pulled from the Discord REST API. 34 messages, 3 participants, across 1 thread.
+- [Discord #news — 2026-12-03](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-03_dcwg-news.md): Append-only capture of #news from 2026-12-03T14:58:51Z to 2026-12-03T14:58:51Z, pulled from the Discord REST API. 1 messages, 1 participants.
 - [Discord #brainstorm — 2026-12-04](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-04_dcwg-brainstorm.md): Append-only capture of #brainstorm from 2026-12-04T05:33:41Z to 2026-12-04T16:29:37Z, pulled from the Discord REST API. 10 messages, 4 participants.
 
 ## Pasted briefs
