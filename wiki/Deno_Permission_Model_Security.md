@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno permission-model security
-schema:description: The 2026-11-08 #general thread in which Summer argued Deno's permission flags carry undocumented footguns, SpaceMonkey answered with a kernel-enforcement plan for his Denext fork of Deno, and Summer pointed to three upstream Deno issues; plus a 2026-11-24 #brainstorm note assigning the openRoot and permission-broker work to SpaceMonkey, the 2026-12-01 deno2shell report of an unpatched sandbox escape in Deno 2.8.3 to 2.9.8 with the group's first reading of whether it reaches Ende, and the 2026-12-02 follow-up in which CaptainLach said he had validated two of the three claims and would push fixes to Dodo, and netop://ウィビ reported a Claude-assisted reading of whether each reaches Ende.
+schema:description: The 2026-11-08 #general thread in which Summer argued Deno's permission flags carry undocumented footguns, SpaceMonkey answered with a kernel-enforcement plan for his Denext fork of Deno, and Summer pointed to three upstream Deno issues; plus a 2026-11-24 #brainstorm note assigning the openRoot and permission-broker work to SpaceMonkey, the 2026-12-01 deno2shell report of an unpatched sandbox escape in Deno 2.8.3 to 2.9.8 with the group's first reading of whether it reaches Ende, the 2026-12-02 follow-up in which CaptainLach said he had validated two of the three claims and would push fixes to Dodo, and netop://ウィビ reported a Claude-assisted reading of whether each reaches Ende, and the 2026-12-04 note in which CaptainLach said upstream had fixed one part of deno2shell, maybe two.
 wazoo:source: dodo
 wiki:priority: medium
 ---
@@ -103,9 +103,13 @@ On 2026-12-02 in `#general` the thread continued, with the participants disagree
 
 He said he was running a full audit, and suggested finding a collection of Rust best practices and applying it to the Rust side: "Being forks of Deno, we're gonna keep running into inherited CVEs as long as the core code stays the same. Ensuring the Rust parts are as idiomatic as possible changes a lot and hopefully, reduces attack surface." `daniellacosse` pointed him to `#rust-resources` for anything he found; see [Rust upskilling for the fork](Rust_Upskilling.md).
 
+## The deno2shell follow-up, continued (2026-12-04)
+
+On 2026-12-04 in `#brainstorm` `CaptainLach` said upstream had fixed one part of deno2shell: "Actually, maybe two, the fix for the third one was already published, and v8 update seems weird". He did not say which parts were fixed, and the remark about the V8 update is his own aside; the V8 move itself is in [Deno fork options and naming](Deno_Fork_Options.md). This follows his 2026-12-02 statement that he had found two of the three problems the post describes, that the third is "too broad", and that he would push fixes to Dodo unless Deno was heard from.
+
 ## Where it stands
 
-Nothing was decided upstream and nothing was filed by the group: the three linked items are existing Deno issues and a discussion, pointed to rather than created. `SpaceMonkey`'s kernel-enforcement plan is his own fork's roadmap. The open questions the thread leaves are the ones `Summer` raised: whether a worker can ever get a safely reduced permission set without a way to enumerate the permission categories, and whether the net allow/deny behavior with proxies is documented anywhere.
+Nothing was filed by the group: the three linked items are existing Deno issues and a discussion, pointed to rather than created. Upstream has fixed one part of the deno2shell report, possibly two, per `CaptainLach` on 2026-12-04 — he did not say which parts. `SpaceMonkey`'s kernel-enforcement plan is his own fork's roadmap. The open questions the thread leaves are the ones `Summer` raised: whether a worker can ever get a safely reduced permission set without a way to enumerate the permission categories, and whether the net allow/deny behavior with proxies is documented anywhere.
 
 ## Related
 

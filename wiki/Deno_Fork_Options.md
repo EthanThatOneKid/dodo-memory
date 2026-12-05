@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno fork options and naming
-schema:description: The two-fork thesis, the naming candidates weighed on 2026-10-11 (Ende, dodo, endo, noend, Pteryx), and what the group agreed a fork must preserve.
+schema:description: The two-fork thesis, the naming candidates weighed on 2026-10-11 (Ende, dodo, endo, noend, Pteryx), and what the group agreed a fork must preserve; plus the 2026-12-04 notes on upstream Deno's move to V8 15.8 and a proposed Deno.which API.
 wazoo:source: dodo
 wiki:priority: high
 ---
@@ -92,6 +92,14 @@ On 2026-11-29 `netop://ウィビ` shared in `#general` a new fork, "similar to E
 
 Later the same evening (2026-11-29, 23:00–23:07 UTC) the thread continued in `#general`, and the first reactions were skeptical. `𐑛𐑦𐑕𐑣𐑸𐑯𐑦 | 最不調和の伝播者 | 異議の元素` said the removal of `test` and `bench` is a deal breaker for him, and added that a lack of FFI might also be a deal breaker for someone else. `netop://ウィビ` called it a toy fork and wondered whether its creator is targeting embedded or some other constrained environment. `CaptainLach` asked why the fork keeps the transpiler at all, when `deno compile` plus `denort` already cover that job. Those are the participants' first impressions, not a review of the code.
 
+## Upstream Deno moved to V8 15.8 (2026-12-04)
+
+On 2026-12-04 in `#brainstorm` `SpaceMonkey` said upstream Deno moved to V8 15.8 that day ([denoland/deno#37269](https://github.com/denoland/deno/pull/37269)), and that Chrome stable is 158 (V8 15.8). The pull request, read through the GitHub API on 2026-12-05, is "chore: update V8 to 15.8", merged 2026-12-03T10:41:07Z by `bartlomieju`.[^3] `CaptainLach` answered that non-V8 builds are broken now, because upstream did not update v8x. `SpaceMonkey` added that Denext's Deno fork made the same V8 15.8 move, and that he had checked the non-V8 path there: `deno_core` still builds on the QuickJS backend (v8x) with the 15.8 changes, and Denext's CI now builds that variant on every run, so a V8 bump cannot silently break it. He offered to share what the port needed if Dodo wants to do the same.
+
+## Deno.which, proposed (2026-12-04)
+
+On 2026-12-04 in `#brainstorm` `𐑛𐑦𐑕𐑣𐑸𐑯𐑦 | 最不調和の伝播者 | 異議の元素` shared [Deno's find-an-executable example](https://docs.deno.com/examples/find_executable/) and said it was weird that Deno never added `Deno.which`. `netop://ウィビ` asked how that would work, and the answer was: more or less the same as `which` on *nix — return the full path to the executable of the command, resolved from the current or provided `PATH`, or throw if it fails — with a shell example showing `which systemctl` returning `/usr/bin/systemctl` and `which does-not-exist` failing. `netop://ウィビ` answered, "Ahhh". Nothing was decided, and the exchange ends there.
+
 ## Open questions
 
 - Whether the compatibility fork is a separate project or a configuration of Ende, now that a plugin ecosystem is on the table. See [Runtime architecture proposals](Runtime_Architecture_Proposals.md).
@@ -103,6 +111,8 @@ Later the same evening (2026-11-29, 23:00–23:07 UTC) the thread continued in `
 [^1]: GitHub API, read 2026-11-07: `stevefan1999-personal/den` (created 2023-04-08, Rust, 17 stars, last pushed 2026-09-25).
 
 [^2]: GitHub API, read 2026-11-30: `ruihe774/de-runtime` (created 2026-11-28, 1 star, 6 open issues, `fork: false`).
+
+[^3]: GitHub API, read 2026-12-05: [denoland/deno#37269](https://github.com/denoland/deno/pull/37269), "chore: update V8 to 15.8", merged 2026-12-03T10:41:07Z by `bartlomieju`.
 
 ## Related
 

@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Formalizing the community
-schema:description: "The 2026-11-19 #propose thread on giving the Deno Core Working Group a formal structure: Ethan's four options, lishaduck's OpenCollective counter, the Open Collective admin question, the question of whether to apply for Open Collective or wait, the poll planned after Fri Nov 20, 5pm PT, daniellacosse's application to Open Collective on 2026-11-23, and the approval reported 2026-12-03 UTC."
+schema:description: "The 2026-11-19 #propose thread on giving the Deno Core Working Group a formal structure: Ethan's four options, lishaduck's OpenCollective counter, the Open Collective admin question, the question of whether to apply for Open Collective or wait, the poll planned after Fri Nov 20, 5pm PT, daniellacosse's application to Open Collective on 2026-11-23, the approval reported 2026-12-03 UTC, and the Dodo Collective going live on Open Collective the same day with its funding goals."
 wazoo:source: dodo
 wazoo:thread: "1572787160032084020"
 wiki:priority: high
@@ -52,9 +52,15 @@ Later that evening (23:00-23:05 UTC) `Ethan:Print"Ethan";:GoTo Ethan` replied in
 
 On 2026-12-03T01:02:47Z `daniellacosse` said in `#general`: "There is some good news - it doesn't look like much yet, but we were approved by Open Collective!" He linked the collective, [The Dodo Collective](https://opencollective.com/are-we-dodo-yet), and said he would dress it up a bit and post it to channel `1558888988398583978`. The admin question — who the group is comfortable with as admins — is still open, and no decision on it is in the capture.
 
+## The Dodo Collective is live on Open Collective
+
+On 2026-12-03T14:58:51Z `daniellacosse` announced in `#news`: "thrilled to announce that The Dodo Collective is now live on OSC!!" He linked the update, [Introducing the Dodo Collective!](https://opencollective.com/are-we-dodo-yet/updates/introducing-the-dodo-collective), and said, "We can finally raise money and issue it to help accelerate the dev process and pay contributors".[^1]
+
+The update, read 2026-12-05, names two funding goals to start with: a yearly budget for GitHub Action Runners, since Deno's integration and release pipeline needs optimization for a more decentralized model and better runners would make development more sustainable; and a pool of money for issue bounties, whose exact policy is still in discussion, to support top contributors for their efforts. The first major milestone it names is the first release, quickly followed by an automated, regular release cadence. The admin question — who the group is comfortable with as admins — is still open, and no decision on it is in the capture.
+
 ## Where it stands
 
-No option was chosen in the capture, and no poll result is in it. The thread was still open at the end of the capture (2026-11-23T23:05:32Z), with the poll due after Fri Nov 20, 5pm PT. The Open Collective application was approved, reported 2026-12-03 UTC; `daniellacosse` said he would post about it to channel `1558888988398583978`. No decision on Open Collective admins is recorded in the capture. The W3C community group option is back on the table as a complement to Open Collective, not a replacement, with showing up to W3C meetings as the suggested first step. The governance question it raises — who has authority to decide — was already open in [Foundation outreach and Bart's reply](Foundation_Outreach.md), and the funding side is in [Sustaining the fork](Fork_Sustainability.md).
+No option was chosen in the capture, and no poll result is in it. The thread was still open at the end of the capture (2026-11-23T23:05:32Z), with the poll due after Fri Nov 20, 5pm PT. The Open Collective application was approved, reported 2026-12-03 UTC; `daniellacosse` said he would post about it to channel `1558888988398583978`, and did so the same day: the Dodo Collective is live, with a yearly GitHub Action Runners budget and an issue-bounty pool as its funding goals; see the section above. No decision on Open Collective admins is recorded in the capture. The W3C community group option is back on the table as a complement to Open Collective, not a replacement, with showing up to W3C meetings as the suggested first step. The governance question it raises — who has authority to decide — was already open in [Foundation outreach and Bart's reply](Foundation_Outreach.md), and the funding side is in [Sustaining the fork](Fork_Sustainability.md).
 
 ## Related
 
@@ -62,3 +68,7 @@ No option was chosen in the capture, and no poll result is in it. The thread was
 - [Sustaining the fork](Fork_Sustainability.md): how the group proposed to pay for any of it, including the funding the structure question blocks.
 - [Deno Core Working Group](Deno_Core_Working_Group.md): the group, which has no stated decision process.
 - [Dodo project roadmap](Project_Roadmap.md): the board Ethan's fourth option would keep using.
+
+## Sources
+
+[^1]: [Introducing the Dodo Collective!](https://opencollective.com/are-we-dodo-yet/updates/introducing-the-dodo-collective), read 2026-12-05: the Dodo Collective is live on Open Collective (OSC); its funding goals are a yearly GitHub Action Runners budget and an issue-bounty pool, and its first milestone is the first release, followed by an automated, regular release cadence.

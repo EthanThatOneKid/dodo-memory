@@ -31,35 +31,5 @@
   "1572787160032084020": "1574561570959265807",
   "1573872541154418782": "1574445624349294705",
   "1574910157966811320": "1574924007969529937",
-  "_pending": [
-    {
-      "capture": "raw/discord/2026-12-04_dcwg-brainstorm.md",
-      "venue": "dcwg-brainstorm",
-      "messages": 10,
-      "offset": 0,
-      "stalls": 0
-    },
-    {
-      "capture": "raw/discord/2026-12-03_dcwg-general.md",
-      "venue": "dcwg-general",
-      "messages": 34,
-      "offset": 0,
-      "stalls": 0
-    },
-    {
-      "capture": "raw/discord/2026-12-03_dcwg-news.md",
-      "venue": "dcwg-news",
-      "messages": 1,
-      "offset": 0,
-      "stalls": 0
-    },
-    {
-      "capture": "raw/discord/2026-12-03_dcwg-ende.md",
-      "venue": "dcwg-ende",
-      "messages": 2,
-      "offset": 0,
-      "stalls": 0
-    }
-  ],
   "1578071857997807648": "1578113915437715668"
 }

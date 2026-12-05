@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Sustaining the fork
-schema:description: The 2026-10-12 #propose thread on how a fork gets funded and maintained past one volunteer, covering the cloud-hosting proposal, the foundation and sponsorship routes, which companies were named as prospects, and the self-hosted platform CaptainLach offered in the thread on 2026-11-08.
+schema:description: The 2026-10-12 #propose thread on how a fork gets funded and maintained past one volunteer, covering the cloud-hosting proposal, the foundation and sponsorship routes, which companies were named as prospects, the self-hosted platform CaptainLach offered in the thread on 2026-11-08, the Dodo Collective going live on Open Collective on 2026-12-03 with its funding goals, and daniellacosse's availability note the same day.
 wazoo:source: dodo
 wazoo:thread: "1559236057663414383"
 wiki:priority: high
@@ -47,9 +47,13 @@ On 2026-11-08 `CaptainLach` returned to the thread with something built rather t
 
 That is a different shape from the cloud product the thread rejected in October: self-hosted, not sold, and already running for his own chatbots rather than pitched as a funding route. See [Self-hosted deploy platform](Self_Hosted_Deploy_Platform.md) for the platform itself.
 
+## daniellacosse's availability (2026-12-03)
+
+On 2026-12-03 in `#general` `daniellacosse` said he felt he was getting over the hump: in about three months he thought he would have his house mostly in order and be able to dedicate more time to developing again, though he added that these things are hard to predict exactly. He also said he certainly would not have chosen to have Deno be deprecated at this time in his life. The personal circumstances he described in the same thread are not recorded here.
+
 ## Where it stands
 
-No cloud product, no foundation, no sponsor, and no bounty program. The one decision the thread contains is the rejection of the cloud route, which `davey` accepted. Open Collective is the option everyone agreed is easiest; the group applied on 2026-11-23 and was approved, reported 2026-12-03 UTC — see [Formalizing the community](Formalizing_the_Community.md). The corporate list exists in the server rather than in this capture, and the outreach has not started because `daniellacosse` judged the project not ready. `CaptainLach`'s self-hosted platform exists and is in closed alpha, but it is not a funding route — he said he is not planning to monetize it.
+No cloud product, no foundation, and no sponsor. The Dodo Collective went live on Open Collective on 2026-12-03, with a yearly GitHub Action Runners budget and an issue-bounty pool as its funding goals; the bounty policy is still in discussion and no money is recorded as raised yet — see [Formalizing the community](Formalizing_the_Community.md). The one decision the thread contains is the rejection of the cloud route, which `davey` accepted. Open Collective is the option everyone agreed is easiest; the group applied on 2026-11-23 and was approved, reported 2026-12-03 UTC — see [Formalizing the community](Formalizing_the_Community.md). The corporate list exists in the server rather than in this capture, and the outreach has not started because `daniellacosse` judged the project not ready. `CaptainLach`'s self-hosted platform exists and is in closed alpha, but it is not a funding route — he said he is not planning to monetize it.
 
 The structural point is worth separating from the funding question: the group's concern is a fork with one maintainer, and every route discussed here either requires more project to sell or more trust than the project has. Nothing in the thread addresses what happens to the fork if the person who is building it stops.
 
@@ -57,7 +61,7 @@ The structural point is worth separating from the funding question: the group's 
 
 - Who administers the Open Collective, now that the application was approved.
 - Whether the corporate outreach happens, and whether a company that already has a Deno integration is a better prospect than one that does not.
-- Whether bounties are used, given they are most useful early and there is no money yet.
+- Whether bounties are used: the issue-bounty pool is now a stated funding goal of the Dodo Collective, but its policy is still in discussion and no money is recorded as raised yet.
 - Whether a fork with a single maintainer is acceptable at all, which is the question `davey` opened with and the thread did not answer.
 
 ## Related

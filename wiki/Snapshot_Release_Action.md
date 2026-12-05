@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Snapshot release action
-schema:description: "daniellacosse's 2026-11-22 #propose thread on a manually-run snapshot release action for Dodo: separate the TypeScript that builds and signs the binary, build signed dated snapshots as GitHub releases named 'Dodo Snapshot <date> <ref>', and a possible install script; plus a 2026-11-29 #general note that binary publishing is waiting on his laptop's return."
+schema:description: "daniellacosse's 2026-11-22 #propose thread on a manually-run snapshot release action for Dodo: separate the TypeScript that builds and signs the binary, build signed dated snapshots as GitHub releases named 'Dodo Snapshot <date> <ref>', and a possible install script; plus a 2026-11-29 #general note that binary publishing is waiting on his laptop's return, and a 2026-12-03 note that the laptop is back but he is busy until the weekend."
 wazoo:source: dodo
 wazoo:thread: "1573872541154418782"
 wiki:priority: medium
@@ -35,9 +35,13 @@ On 2026-11-22 `SpaceMonkey` asked whether to discontinue macOS Intel builds earl
 
 On 2026-11-29 in `#general` `daniellacosse` said he had "been pleased to see steam picking up on Dodo as well" and that he hoped to get his laptop back "in the next couple of days so I can get the binary publishing finally." No date was given for the laptop's return, and the capture does not say what else is blocking the publishing beyond that.
 
+## Laptop back, still busy until the weekend (2026-12-03)
+
+On 2026-12-03 in `#general` `Sandeep Kumar Kuanar✌🏼` greeted `daniellacosse` with "Finally you can do it. Right? Be more productive?" — the laptop is back. `daniellacosse` answered, "in theory!! ive got a lot going on until the weekend". No date for the binary publishing is named in the capture, and nothing else is recorded as blocking it beyond that.
+
 ## Where it stands
 
-A proposal only. The thread continued to 2026-11-23T15:24:48Z with the macOS Intel exchange above: no decision to drop Intel builds, continuity chosen for now. The snapshot action itself remains a proposal with no decision recorded.
+A proposal only. The thread continued to 2026-11-23T15:24:48Z with the macOS Intel exchange above: no decision to drop Intel builds, continuity chosen for now. The snapshot action itself remains a proposal with no decision recorded. The binary publishing it would feed is still waiting: the laptop is back as of 2026-12-03, but `daniellacosse` said he has a lot going on until the weekend.
 
 ## Related
 
