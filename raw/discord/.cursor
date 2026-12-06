@@ -32,20 +32,5 @@
   "1573872541154418782": "1574445624349294705",
   "1574910157966811320": "1574924007969529937",
   "1578071857997807648": "1578113915437715668",
-  "_pending": [
-    {
-      "capture": "raw/discord/2026-12-05_dcwg-brainstorm.md",
-      "venue": "dcwg-brainstorm",
-      "messages": 12,
-      "offset": 0,
-      "stalls": 0
-    },
-    {
-      "capture": "raw/discord/2026-12-05_dcwg-general.md",
-      "venue": "dcwg-general",
-      "messages": 2,
-      "offset": 0,
-      "stalls": 0
-    }
-  ]
+  "_pending": []
 }

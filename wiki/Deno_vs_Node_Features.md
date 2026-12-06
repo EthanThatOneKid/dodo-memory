@@ -57,6 +57,14 @@ Asked by `Ooker` whether this means the program calls another process and the ru
 
 On 2026-12-01 in `#general` the same participant shared the full documentation for the package, now version 0.0.5, describing it as "a subset of various Deno APIs implemented on Node.js, Bun, Ant and Porffor". Ant is a runtime name new to this record: nothing in the capture says what it is, and it was not checked here. The version had moved from 0.0.2 on 2026-11-24; see [Community and press reaction](Community_and_Press_Reaction.md) for the earlier shares.
 
+### Subprocess spawn errors: synchronous in Deno, asynchronous in Node (2026-12-05)
+
+On 2026-12-05 in `#brainstorm`, `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` linked the `process/common.mjs` file of their `ltgcgo/octavia` project (lines 44–225) and said they had to mimic a `which` variant on Node.js just to attempt to recreate the Deno API shape without crashing. The `which` mimic follows the `Deno.which` proposal from the day before; see [Deno fork options and naming](Deno_Fork_Options.md).
+
+`CaptainLach` asked why PATH resolution matters when you can just launch the program and see the error code. The answer was about error timing: Deno errors out synchronously, while Node.js errors out asynchronously and crashes the whole event loop if unhandled. The example given was running `Deno.spawn("ffmpeg")` and having the whole program crash because FFmpeg was not installed — "the pain of mismatched paradigms between Deno and Node.js".
+
+`CaptainLach` asked whether the error could be caught in an `on('error')` handler. `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` said yes, but that is asynchronous, while Deno throws synchronously, "so does Bun". `CaptainLach` pushed back that there are still more errors that can only be caught asynchronously, so the timing matters only for compatibility's sake. The reply was that compatibility is the point: they are recreating Deno's APIs on Node.js, and if an error that is synchronous in Deno cannot surface synchronously on Node.js, "that's not really recreating Deno's API is it?" They added that if Deno's subprocess asynchronous spawning APIs — specifically `Deno.Command.spawn` and `Deno.spawn` — were actually promise-based, this would not really be a problem. Nothing was decided, and the exchange ends there.
+
 ## Timer namespaces and `Deno.(un)?refTimer` (2026-11-10)
 
 In `#general` on 2026-11-10, `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` reported that `Deno.refTimer` expects a `NodeJS.Timeout` rather than the `number | NodeJS.Timeout` its documentation states, and that `Deno.unrefTimer` did nothing with the numeric id returned by `setTimeout` on Deno 2.9.8. They linked plumbing in their own `ltgcgo/octavia` commit to work around it.
