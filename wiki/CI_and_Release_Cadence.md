@@ -86,6 +86,8 @@ Later the same day (23:48-23:54 UTC) `daniellacosse` said the CI is rough, that 
 
 On 2026-12-06 `killioiden` asked in `#general` when Dodo will come to nixpkgs. `daniellacosse` answered, "After we have our first release," adding that he had a lot of life thrown at him recently but was doing some work on the CI/CD that day. That is consistent with the repository having no releases when read on 2026-10-31; see [Dodo project roadmap](Project_Roadmap.md). Nothing was said about who would package it or how.
 
+The thread continued that evening and the next day. `CaptainLach` said that, for now, Dodo "has a proper nix flake in the repo" — a flake exists even though there is no nixpkgs package yet. `SpaceMonkey` warned it might take longer than just after the first release: nixpkgs wants adoption first, which is what he was told when he tried to add Denext. `daniellacosse` clarified that he had not specified how long, only that it would be after the first release.
+
 ## Where it stands
 
 Nothing was decided for Dodo. Ende's numbers are a single before-and-after on a different codebase. The record does not show Dodo's own CI duration, or whether any of these changes were applied to it. On 2026-11-11 the record does show Dodo's CI state on pull request 17: 23 checks failing, with the Node 20 bump offered but not done. On 2026-11-22 `daniellacosse` proposed a separate snapshot release action instead of modifying the existing CI: [Snapshot release action](Snapshot_Release_Action.md).
