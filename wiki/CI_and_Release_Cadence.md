@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: CI and release cadence
-schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8, a 2026-11-29 #brainstorm note on pull request 50 redoing the op-context fix, a 2026-11-30 #brainstorm reaction to it, and a 2026-12-06 #general note that nixpkgs packaging waits for the first release.
+schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8, a 2026-11-29 #brainstorm note on pull request 50 redoing the op-context fix, a 2026-11-30 #brainstorm reaction to it, a 2026-12-06 #general note that nixpkgs packaging waits for the first release, and daniellacosse's 2026-12-11 #propose thread on facilitating pull request reviews with estimated review times and a weekly digest.
 wazoo:source: dodo
 wiki:priority: medium
 ---
@@ -87,6 +87,10 @@ Later the same day (23:48-23:54 UTC) `daniellacosse` said the CI is rough, that 
 On 2026-12-06 `killioiden` asked in `#general` when Dodo will come to nixpkgs. `daniellacosse` answered, "After we have our first release," adding that he had a lot of life thrown at him recently but was doing some work on the CI/CD that day. That is consistent with the repository having no releases when read on 2026-10-31; see [Dodo project roadmap](Project_Roadmap.md). Nothing was said about who would package it or how.
 
 The thread continued that evening and the next day. `CaptainLach` said that, for now, Dodo "has a proper nix flake in the repo" — a flake exists even though there is no nixpkgs package yet. `SpaceMonkey` warned it might take longer than just after the first release: nixpkgs wants adoption first, which is what he was told when he tried to add Denext. `daniellacosse` clarified that he had not specified how long, only that it would be after the first release.
+
+## Facilitating pull request reviews (2026-12-11)
+
+On 2026-12-11 in `#propose` `daniellacosse` proposed estimating each pull request's human review time on push and posting a weekly Discord digest of what needs reviewing, shortest first: [Facilitating pull request reviews](Facilitating_PR_Reviews.md).
 
 ## Where it stands
 
