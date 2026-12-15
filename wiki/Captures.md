@@ -8,7 +8,7 @@ wiki:priority: medium
 
 # Captures
 
-Everything in this memory is derived from the 133 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
+Everything in this memory is derived from the 134 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
 
 The repository is public, so these files are readable in place. The same files are also served verbatim by this site under the repository's `raw/` path, so the evidence travels with the pages that cite it.
 
@@ -145,6 +145,7 @@ The repository is public, so these files are readable in place. The same files a
 - [Discord #brainstorm — 2026-12-12](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-12_dcwg-brainstorm.md): Append-only capture of #brainstorm from 2026-12-12T17:46:21Z to 2026-12-12T17:46:21Z, pulled from the Discord REST API. 1 messages, 1 participants.
 - [Discord #ende — 2026-12-12](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-12_dcwg-ende.md): Append-only capture of #ende from 2026-12-12T04:50:04Z to 2026-12-12T05:05:24Z, pulled from the Discord REST API. 2 messages, 2 participants.
 - [Discord #ende — 2026-12-13](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-13_dcwg-ende.md): Append-only capture of #ende from 2026-12-13T17:27:56Z to 2026-12-13T17:27:56Z, pulled from the Discord REST API. 1 messages, 1 participants.
+- [Discord #general — 2026-12-14](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-14_dcwg-general.md): Append-only capture of #general from 2026-12-14T22:17:29Z to 2026-12-15T01:37:29Z, pulled from the Discord REST API. 4 messages, 2 participants.
 
 ## Pasted briefs
 
