@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno Desktop and Laufey
-schema:description: The 2026-10-16 to 2026-12-01 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate, and his unreviewed Laufey fixes including tray icons.
+schema:description: The 2026-10-16 to 2026-12-15 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate, his unreviewed Laufey fixes including tray icons, and the trusted-origins bindings fix waiting on Laufey API 36.
 wazoo:source: dodo
 wiki:priority: low
 ---
@@ -70,12 +70,19 @@ On 2026-12-01 in `#general` `CaptainLach` said he was pushing changes to Laufey 
 
 The issue, read 2026-12-02, is Windows-specific: filed by `bakasmarius` on 2026-10-03 and still open, it reports that on Windows 11 with Laufey 0.7.0 a menu item's `icon` (and `checked`/`tooltip`) renders in application and context menus but not in the tray menu, because `tray_win.cc`'s `BuildWinMenuFromValue()` never reads those fields. The Linux half of `CaptainLach`'s claim — tray icons not configurable there — is his own, and the capture does not say whether a fix for either platform landed.
 
+## Trusted origins for bindings, blocked on Laufey (2026-12-15)
+
+The sender-verification issue `Summer` linked on 2026-11-08 has a fix in flight on both sides. On 2026-12-15 in `#general`, reviewing the in-review column, `Sandeep Kumar Kuanar✌🏼` picked up [`are-we-dodo-yet/dodo` pull request 63, "fix(desktop): only trusted origins can call bindings"](https://github.com/are-we-dodo-yet/dodo/pull/63) and later reported what it still needs: an upstream Laufey API 36 release, with `laufey#4` unreviewed, unresolved API questions (`url::Origin` versus `&[String]`), and Dodo-side tests and docs.[^7] Read through the GitHub API on 2026-12-16, pull request 63 is open, and its body says the check itself lives in Laufey ([`are-we-dodo-yet/laufey` pull request 4, "feat: only dispatch JS calls from trusted origins"](https://github.com/are-we-dodo-yet/laufey/pull/4), also open), so Dodo only configures which origins are trusted and the binding dispatcher only ever receives calls that passed. That is the Electron checklist item 17 fix, validating the sender of IPC calls, done in the webview layer rather than in each runtime.
+
+The same evening `Tadda` said he was not clear from the various comments whether he needed to include fixes in his pull request, that he was available to make them if needed, and that he could see comments on Dodo's pull request side but was asking about the Laufey side, "which is, after all, where the real development is happening". No answer is in the capture, so which side the remaining fixes belong on was still open at the end of 2026-12-15. See [Facilitating pull request reviews](Facilitating_PR_Reviews.md) for the review push this was part of.
+
 ## Open questions
 
 - Whether Dodo keeps Laufey, forks it, or moves to `wry`.
 - Whether Dodo desktop apps use CEF or native webviews, and whether Laufey gains QtWebEngine support.
 - Whether a CLA is adopted, and whether Deno's pull requests can be applied given its CLA.
 - Whether `Tadda`'s fixes land in Laufey, Deno, or Dodo.
+- Whether the trusted-origins bindings fix lands as `url::Origin` or `&[String]`, and which side, Dodo or Laufey, the remaining fixes belong on.
 
 ## Related
 
@@ -99,3 +106,5 @@ The issue, read 2026-12-02, is Windows-specific: filed by `bakasmarius` on 2026-
 [^5]: The three upstream items `Summer` linked on 2026-11-08: [denoland/deno discussions #36651](https://github.com/denoland/deno/discussions/36651), [issues #36861](https://github.com/denoland/deno/issues/36861), [issues #36860](https://github.com/denoland/deno/issues/36860). Titles read 2026-11-09; their open/closed state was not checked.
 
 [^6]: [littledivy/laufey issues #104](https://github.com/littledivy/laufey/issues/104), "MenuItem.icon / checked / tooltip are ignored by the Windows tray menu (tray_win.cc)": title, body, and open state read 2026-12-02; filed 2026-10-03 by `bakasmarius`.
+
+[^7]: GitHub API, read 2026-12-16: [`are-we-dodo-yet/dodo` pull request 63](https://github.com/are-we-dodo-yet/dodo/pull/63), "fix(desktop): only trusted origins can call bindings", open, 6 files, +99/−13, its body placing the check in Laufey; [`are-we-dodo-yet/laufey` pull request 4](https://github.com/are-we-dodo-yet/laufey/pull/4), "feat: only dispatch JS calls from trusted origins", open, adding the sender URL as API 36.

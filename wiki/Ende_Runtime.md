@@ -130,6 +130,10 @@ His explanation, quoted in the channel, is that the refusal itself is right: the
 
 The security framing was questioned the next day. On 2026-12-12 in `#ende` `lishaduck` said allowing global-augmenting types is non-ideal and they fully support banning it, but asked how it would affect security, beyond encouraging APIs that augment globals. `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` answered that it is "more or less a sanitisation thing" and that, security-wise, they do not really see it either. That leaves the 2026-12-11 claim that packages changing users' globals would be terrible for security standing as `netop://ウィビ`'s position, with two other participants unconvinced of the security angle; no resolution is recorded.
 
+## Overwriting without consent (2026-12-13)
+
+On 2026-12-13 in `#ende` `netop://ウィビ` stated a general security position: "Overwriting a user's _anything_ without explicit consent is an attack vector. That's enough for me. If I could enumerate the ways _how_, I'd be a hacker. Those people are much more clever than I am." The capture carries no preceding thread, so what overwriting he was answering is not in the record; the statement stands as his stated rule, in line with the consent framing of the global-augmentation exchange above and the permissions work in [Per-package permissions](Per_Package_Permissions.md).
+
 ## How Ende is funded (2026-12-03)
 
 On 2026-12-03 in `#general` `Sandeep Kumar Kuanar✌🏼` asked how Ende is funded and whether it is open source. `netop://ウィビ` answered, "Ah, it's not funded." `daniellacosse` called it "self-funded", and `Sandeep Kumar Kuanar✌🏼` called it "Bootstrapped", adding that he hoped `netop://ウィビ` was not burning out. Whether it is open source was not answered in the capture. The same day `netop://ウィビ` said he had to clean up his extensions example repository, but that it would be up that day — the examples repository he had said on 2026-12-02 he would push up to showcase extensions functionality.

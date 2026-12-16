@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: CI and release cadence
-schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8, a 2026-11-29 #brainstorm note on pull request 50 redoing the op-context fix, a 2026-11-30 #brainstorm reaction to it, a 2026-12-06 #general note that nixpkgs packaging waits for the first release, and daniellacosse's 2026-12-11 #propose thread on facilitating pull request reviews with estimated review times and a weekly digest.
+schema:description: The 2026-10-14 to 2026-10-17 #ende discussion of how long the forks' CI runs, what Ende did to cut it from 34 to 13 minutes, the options for Dodo, and whether nightlies are worth keeping; plus a 2026-11-08 #general note on Dependabot and CodeQL being turned off for noise, a 2026-11-11 #general note on Dodo pull request 17's failing checks and the Node 20 CI, 2026-11-19 #brainstorm notes on self-hosted runners, 2026-11-24 #brainstorm notes on pulling in Deno 2.9.8, a 2026-11-29 #brainstorm note on pull request 50 redoing the op-context fix, a 2026-11-30 #brainstorm reaction to it, a 2026-12-06 #general note that nixpkgs packaging waits for the first release,, daniellacosse's 2026-12-11 #propose thread on facilitating pull request reviews with estimated review times and a weekly digest, and the 2026-12-15 merge of pull request 66 fixing the linux-x86_64 release OOM and the macOS lint timeout.
 wazoo:source: dodo
 wiki:priority: medium
 ---
@@ -92,6 +92,12 @@ The thread continued that evening and the next day. `CaptainLach` said that, for
 
 On 2026-12-11 in `#propose` `daniellacosse` proposed estimating each pull request's human review time on push and posting a weekly Discord digest of what needs reviewing, shortest first: [Facilitating pull request reviews](Facilitating_PR_Reviews.md).
 
+## Pull request 66: release OOM and macOS lint timeout (2026-12-15)
+
+On 2026-12-15 in `#general` `daniellacosse` handed `Sandeep Kumar Kuanar✌🏼` two short pull requests from the in-review column, [#48](https://github.com/are-we-dodo-yet/dodo/pull/48) and [#66](https://github.com/are-we-dodo-yet/dodo/pull/66), calling #66 short and kind of important. `Sandeep Kumar Kuanar✌🏼` reviewed it the same day: the exact fix recommended in the discussion was implemented, `cargoBuildReleaseDenoCommand` and target ordering were correct, `ci.ts` matched the plan, the generated `ci.generated.yml` had no unintended drift, and GitHub Actions were all green. His one process note was that separate Cargo invocations can alter feature unification, so the `tests/util/server/Cargo.toml` feature-unification change needed its context in the commit history or a brief merge note. `daniellacosse` asked him to leave those comments on the pull request, and `Sandeep Kumar Kuanar✌🏼` then merged it, saying #48 would be easier now that #66 was in.
+
+The merge is verified: [`are-we-dodo-yet/dodo` pull request 66, "ci: fix linux-x86_64 release OOM and macOS lint timeout"](https://github.com/are-we-dodo-yet/dodo/pull/66) merged 2026-12-15T18:40:19Z, 3 files, +88/−24.[^3] Its body describes two deterministic CI failures on the standard GitHub-hosted runners, seen on `main` and on pull requests: the `build release linux-x86_64` job being OOM-killed, and a macOS lint timeout. Pull request 48, "chore: hoist roadmap into readme link", was still open when read on 2026-12-16.[^3] See [Facilitating pull request reviews](Facilitating_PR_Reviews.md) for the review push this was part of.
+
 ## Where it stands
 
 Nothing was decided for Dodo. Ende's numbers are a single before-and-after on a different codebase. The record does not show Dodo's own CI duration, or whether any of these changes were applied to it. On 2026-11-11 the record does show Dodo's CI state on pull request 17: 23 checks failing, with the Node 20 bump offered but not done. On 2026-11-22 `daniellacosse` proposed a separate snapshot release action instead of modifying the existing CI: [Snapshot release action](Snapshot_Release_Action.md).
@@ -107,3 +113,5 @@ Nothing was decided for Dodo. Ende's numbers are a single before-and-after on a 
 [^1]: [`are-we-dodo-yet/dodo` pull request 39](https://github.com/are-we-dodo-yet/dodo/pull/39), "chore: sync upstream Deno v2.9.8", read through the GitHub API on 2026-11-25: draft, open, created 2026-11-24T15:39:17Z by `nightness`, 3 commits, 14 files, +309/−42.
 
 [^2]: [`are-we-dodo-yet/dodo` pull request 50](https://github.com/are-we-dodo-yet/dodo/pull/50), "fix(core): keep op contexts alive until the isolate is disposed", read through the GitHub API on 2026-11-30: open, not a draft, created 2026-11-29T06:43:41Z by `CertainLach`, 1 commit, 8 files, +95/−3.
+
+[^3]: GitHub API, read 2026-12-16: [`are-we-dodo-yet/dodo` pull request 66](https://github.com/are-we-dodo-yet/dodo/pull/66), "ci: fix linux-x86_64 release OOM and macOS lint timeout", merged 2026-12-15T18:40:19Z, 3 files, +88/−24; pull request 48, "chore: hoist roadmap into readme link", open.

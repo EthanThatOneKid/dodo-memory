@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Facilitating pull request reviews
-schema:description: "daniellacosse's 2026-12-11 #propose thread on facilitating pull request reviews: an action that estimates human review time and marks each change on push, a weekly Discord digest of what needs reviewing with the shortest reviews first, and the two goals behind it — smaller pull requests and more reviewers."
+schema:description: "daniellacosse's 2026-12-11 #propose thread on facilitating pull request reviews, with estimated review times and a weekly digest, and the manual review push that followed in #general on 2026-12-14 to 2026-12-15, when Sandeep Kumar Kuanar took on the in-review column and merged pull request 66."
 wazoo:source: dodo
 wazoo:thread: "1580954880640815104"
 wiki:priority: medium
@@ -21,10 +21,28 @@ He proposed a pull request action that roughly estimates the human review time a
 
 "Impactful" was, by his own account, a low-resolution note to himself to define later. The impact of a merge matters somewhat less, he said: impact can be assumed to be "1" for now, making time needed the core metric, though with two approvals required per pull request the second review is slightly more impactful than the first. Front-loading the quick wins serves people who only have time to look at one thing and still know they helped.
 
+## A manual review push (2026-12-14 to 2026-12-15)
+
+Three days later the review queue was worked by hand in `#general`. On 2026-12-14 `Sandeep Kumar Kuanar✌🏼` said he was free and willing to contribute, and asked whether any open tabs needed managing. `daniellacosse` answered that the project could really use pull request reviews, pointing at the "in review" column of the [Dodo project board](https://github.com/orgs/are-we-dodo-yet/projects/2?pane=info), and added that a few were small, had only one approval, and needed a second. Asked about deadlines on 2026-12-15, he said "just, as soon as possible!"
+
+`Sandeep Kumar Kuanar✌🏼` said he would focus first on two items from that column, giving himself a day to review them together: issue [#38, "Decouple TSC fork; replace with tsrs"](https://github.com/are-we-dodo-yet/dodo/issues/38), and pull request [#63, "fix(desktop): only trusted origins can call bindings"](https://github.com/are-we-dodo-yet/dodo/pull/63).[^1] `daniellacosse` then added two short ones, [#48](https://github.com/are-we-dodo-yet/dodo/pull/48) and [#66](https://github.com/are-we-dodo-yet/dodo/pull/66), noting that another small one had just been merged. `Sandeep Kumar Kuanar✌🏼` took those on as well.
+
+Pull request 66 is the one that landed. After reviewing it, `Sandeep Kumar Kuanar✌🏼` reported that the fix matched what the discussion had recommended, that the generated CI workflow had no unintended drift, and that GitHub Actions were all green; his one process note was that the `tests/util/server/Cargo.toml` feature-unification change needed its context recorded in the commit history or a merge note, because separate Cargo invocations can alter feature unification. `daniellacosse` asked him to leave those comments on the pull request and confirmed he should have write permissions. `Sandeep Kumar Kuanar✌🏼` then reported "merged #66" and said #48 would be easier now. The merge is verified: pull request 66, "ci: fix linux-x86_64 release OOM and macOS lint timeout", merged 2026-12-15T18:40:19Z.[^2] See [CI and release cadence](CI_and_Release_Cadence.md).
+
+The other items stayed open. Later on 2026-12-15 `Sandeep Kumar Kuanar✌🏼` reported that pull request 63 needs an upstream Laufey API 36 release, with `laufey#4` unreviewed, plus unresolved API questions (`url::Origin` versus `&[String]`) and Dodo-side tests and docs; see [Deno Desktop and Laufey](Deno_Desktop_and_Laufey.md). That evening `Tadda` said he was not clear, from the various comments, whether he needed to include fixes in his pull request, that he was available to make fixes if needed, and that he could see comments on Dodo's pull request side but was asking about the Laufey side, "which is, after all, where the real development is happening". No answer is in the capture.
+
 ## Where it stands
 
-A proposal only. Nothing was decided or built in the capture, and no owner is recorded.
+The action and digest remain a proposal only: nothing was decided or built in the capture, and no owner is recorded. What the record does show, as of 2026-12-15, is the manual version of the same idea working once: a volunteer was pointed at the in-review column, picked the small items needing a second approval, and merged one of them the same day, while the desktop bindings item stayed blocked on its Laufey counterpart and its author unsure which side the fixes belong on.
 
 ## Related
 
-- [CI and release cadence](CI_and_Release_Cadence.md): the CI state and release process the review queue sits behind.
+- [CI and release cadence](CI_and_Release_Cadence.md): the CI state and release process the review queue sits behind, including pull request 66.
+- [Deno Desktop and Laufey](Deno_Desktop_and_Laufey.md): the trusted-origins bindings work behind pull request 63.
+- [TypeScript 7 and type-aware tooling](TypeScript_7_and_Tooling.md): the tsrs decoupling behind issue 38.
+
+## Sources
+
+[^1]: GitHub API, read 2026-12-16: `are-we-dodo-yet/dodo` issue #38, "Decouple TSC fork; replace with tsrs", open, assigned to `CertainLach`, with pull request #52, "feat: replace tsc/tsgo with tsrs", open against it; pull request #63, "fix(desktop): only trusted origins can call bindings", open; pull request #48, "chore: hoist roadmap into readme link", open.
+
+[^2]: [`are-we-dodo-yet/dodo` pull request 66](https://github.com/are-we-dodo-yet/dodo/pull/66), "ci: fix linux-x86_64 release OOM and macOS lint timeout", read through the GitHub API on 2026-12-16: merged 2026-12-15T18:40:19Z, 3 files, +88/−24.
