@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno Desktop and Laufey
-schema:description: The 2026-10-16 to 2026-12-15 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate, his unreviewed Laufey fixes including tray icons, and the trusted-origins bindings fix waiting on Laufey API 36.
+schema:description: The 2026-10-16 to 2026-12-16 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate, his unreviewed Laufey fixes including tray icons, and the trusted-origins bindings fix waiting on Laufey API 36, with its origin API direction settled on 2026-12-16.
 wazoo:source: dodo
 wiki:priority: low
 ---
@@ -70,11 +70,13 @@ On 2026-12-01 in `#general` `CaptainLach` said he was pushing changes to Laufey 
 
 The issue, read 2026-12-02, is Windows-specific: filed by `bakasmarius` on 2026-10-03 and still open, it reports that on Windows 11 with Laufey 0.7.0 a menu item's `icon` (and `checked`/`tooltip`) renders in application and context menus but not in the tray menu, because `tray_win.cc`'s `BuildWinMenuFromValue()` never reads those fields. The Linux half of `CaptainLach`'s claim — tray icons not configurable there — is his own, and the capture does not say whether a fix for either platform landed.
 
-## Trusted origins for bindings, blocked on Laufey (2026-12-15)
+## Trusted origins for bindings, blocked on Laufey (2026-12-15 to 2026-12-16)
 
 The sender-verification issue `Summer` linked on 2026-11-08 has a fix in flight on both sides. On 2026-12-15 in `#general`, reviewing the in-review column, `Sandeep Kumar Kuanar✌🏼` picked up [`are-we-dodo-yet/dodo` pull request 63, "fix(desktop): only trusted origins can call bindings"](https://github.com/are-we-dodo-yet/dodo/pull/63) and later reported what it still needs: an upstream Laufey API 36 release, with `laufey#4` unreviewed, unresolved API questions (`url::Origin` versus `&[String]`), and Dodo-side tests and docs.[^7] Read through the GitHub API on 2026-12-16, pull request 63 is open, and its body says the check itself lives in Laufey ([`are-we-dodo-yet/laufey` pull request 4, "feat: only dispatch JS calls from trusted origins"](https://github.com/are-we-dodo-yet/laufey/pull/4), also open), so Dodo only configures which origins are trusted and the binding dispatcher only ever receives calls that passed. That is the Electron checklist item 17 fix, validating the sender of IPC calls, done in the webview layer rather than in each runtime.
 
-The same evening `Tadda` said he was not clear from the various comments whether he needed to include fixes in his pull request, that he was available to make them if needed, and that he could see comments on Dodo's pull request side but was asking about the Laufey side, "which is, after all, where the real development is happening". No answer is in the capture, so which side the remaining fixes belong on was still open at the end of 2026-12-15. See [Facilitating pull request reviews](Facilitating_PR_Reviews.md) for the review push this was part of.
+The same evening `Tadda` said he was not clear from the various comments whether he needed to include fixes in his pull request, that he was available to make them if needed, and that he could see comments on Dodo's pull request side but was asking about the Laufey side, "which is, after all, where the real development is happening". No answer is in that capture, so which side the remaining fixes belong on was still open at the end of 2026-12-15. See [Facilitating pull request reviews](Facilitating_PR_Reviews.md) for the review push this was part of.
+
+On 2026-12-16 in `#general`, `Sandeep Kumar Kuanar✌🏼` answered, addressing the participant at handle `1559636246362333259`: the real work is on the Laufey side, and `laufey#4` comes first. The direction he gave settles the API question as a split rather than a choice. The bindgen/C ABI boundary stays string-based (`&[String]` / C strings), because, he said, `url::Origin` is not FFI-safe; inside the Rust implementation those strings are parsed once into `url::Origin`, and canonical Origin values are stored and compared rather than raw strings. Opaque origins (`data:`, `file:`, sandboxed) are to be handled explicitly so they do not accidentally match named origins, with `trustAnyOrigin` staying the explicit opt-out. He also closed another participant's question: `--allow-net` does not replace this check, because it governs network requests, not which webview origins can call native bindings. On the Dodo side, pull request 63 needs no fixes yet; once `laufey#4` merges and an API-36 release is cut, the plan he stated is to repoint pull request 63 off the fork commit, regenerate the checksums and lockfile, and add the Dodo-side wiring, test, and docs. Asked by `daniellacosse` whether he intended to move his reviewing eyes to `laufey#4`, `Sandeep Kumar Kuanar✌🏼` said okay and that he would need more time; `daniellacosse` told him to take as much as he needs, so the review moved to the Laufey pull request with no deadline stated.
 
 ## Open questions
 
@@ -82,7 +84,7 @@ The same evening `Tadda` said he was not clear from the various comments whether
 - Whether Dodo desktop apps use CEF or native webviews, and whether Laufey gains QtWebEngine support.
 - Whether a CLA is adopted, and whether Deno's pull requests can be applied given its CLA.
 - Whether `Tadda`'s fixes land in Laufey, Deno, or Dodo.
-- Whether the trusted-origins bindings fix lands as `url::Origin` or `&[String]`, and which side, Dodo or Laufey, the remaining fixes belong on.
+- Whether `laufey#4` passes review and an API-36 release is cut, so Dodo pull request 63 can be repointed off the fork commit and gain its wiring, test, and docs.
 
 ## Related
 
