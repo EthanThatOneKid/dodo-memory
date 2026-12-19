@@ -1,7 +1,7 @@
 ---
 "@type": schema:SoftwareApplication
 schema:name: Ende
-schema:description: A Deno fork by Paul Anthony Webb that keeps the Deno namespace and drops Node compatibility, Deno Deploy, KV, and Jupyter; public since 2026-10-13, first release v2026.10.14, with its own docs site and standard library.
+schema:description: A Deno fork by Paul Anthony Webb that keeps the Deno namespace and drops Node compatibility, Deno Deploy, KV, and Jupyter; public since 2026-10-13, first release v2026.10.14, with its own docs site and standard library and a community forum announced 2026-12-16.
 schema:applicationCategory: DeveloperApplication
 schema:author:
   schema:name: Paul Anthony Webb
@@ -134,6 +134,10 @@ The security framing was questioned the next day. On 2026-12-12 in `#ende` `lish
 
 On 2026-12-13 in `#ende` `netop://ウィビ` stated a general security position: "Overwriting a user's _anything_ without explicit consent is an attack vector. That's enough for me. If I could enumerate the ways _how_, I'd be a hacker. Those people are much more clever than I am." The capture carries no preceding thread, so what overwriting he was answering is not in the record; the statement stands as his stated rule, in line with the consent framing of the global-augmentation exchange above and the permissions work in [Per-package permissions](Per_Package_Permissions.md).
 
+## A community forum (2026-12-16)
+
+On 2026-12-16 in `#ende` `netop://ウィビ` announced that Ende now has a forum at [imagination.industries/ende](https://imagination.industries/ende), linking the announcement posts on [pr.inc.sh](https://pr.inc.sh/@ende/statuses/01MA0BBXEW6YN33VT8DV0CMTFG) and [Bluesky](https://bsky.app/profile/ende.sh/post/3n4sv5dqztk2p). The announcement's claim is that forums are better for community than platforms like Mastodon, Bluesky, and Discord, and that major updates will still be announced on those accounts while everything else moves to the forum. That is the project's stated direction, not a measured outcome. `Sandeep Kumar Kuanar✌🏼` said he had just signed up and praised the interface and the signup feel; `netop://ウィビ` said one of his Mastodon buddies built it and that it is still alpha. Read on 2026-12-19, the forum page loads as "Ende · the modern TypeScript runtime for serious devs", described as a community space for Ende users and enthusiasts, with Roadmap and Intro to Ende topics.[^12]
+
 ## How Ende is funded (2026-12-03)
 
 On 2026-12-03 in `#general` `Sandeep Kumar Kuanar✌🏼` asked how Ende is funded and whether it is open source. `netop://ウィビ` answered, "Ah, it's not funded." `daniellacosse` called it "self-funded", and `Sandeep Kumar Kuanar✌🏼` called it "Bootstrapped", adding that he hoped `netop://ウィビ` was not burning out. Whether it is open source was not answered in the capture. The same day `netop://ウィビ` said he had to clean up his extensions example repository, but that it would be up that day — the examples repository he had said on 2026-12-02 he would push up to showcase extensions functionality.
@@ -178,3 +182,5 @@ The post also supplies the argument for urgency. It points at Disc, Deno's Postg
 [^10]: [Ende roadmap](https://ende.sh/roadmap) and [Ende changelog](https://ende.sh/changelog), read 2026-11-18: both pages load; the roadmap lists the four sections summarized above and the changelog's latest entry is `v2026.11.10`.
 
 [^11]: [theende/ende v2026.12.01](https://github.com/theende/ende/releases/tag/v2026.12.01), read through the GitHub API on 2026-12-05: published 2026-12-02T02:34:46Z; highlights are sandboxed extensions, per-package permissions, `Ende.openRoot`, a more predictable CLI, improved permission management, and Unicode 17 support.
+
+[^12]: [Ende forum](https://imagination.industries/ende), read 2026-12-19: the page loads with the title "Ende · the modern TypeScript runtime for serious devs" and the description "Community space for Ende users and enthusiasts", with Roadmap and Intro to Ende topics. The announcement posts `netop://ウィビ` linked on 2026-12-16 are [pr.inc.sh](https://pr.inc.sh/@ende/statuses/01MA0BBXEW6YN33VT8DV0CMTFG) and [Bluesky](https://bsky.app/profile/ende.sh/post/3n4sv5dqztk2p).

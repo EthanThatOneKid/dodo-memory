@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Facilitating pull request reviews
-schema:description: "daniellacosse's 2026-12-11 #propose thread on facilitating pull request reviews, with estimated review times and a weekly digest, and the manual review push that followed in #general on 2026-12-14 to 2026-12-16, when Sandeep Kumar Kuanar took on the in-review column, merged pull request 66, and agreed to review Laufey pull request 4."
+schema:description: "daniellacosse's 2026-12-11 #propose thread on facilitating pull request reviews, with estimated review times and a weekly digest, and the manual review push that followed in #general on 2026-12-14 to 2026-12-16, when Sandeep Kumar Kuanar took on the in-review column, merged pull request 66, and agreed to review Laufey pull request 4, which was ready for review again that evening after origin-storage fixes and a follow-up issue."
 wazoo:source: dodo
 wazoo:thread: "1580954880640815104"
 wiki:priority: medium
@@ -31,9 +31,11 @@ Pull request 66 is the one that landed. After reviewing it, `Sandeep Kumar Kuana
 
 The other items stayed open. Later on 2026-12-15 `Sandeep Kumar Kuanar✌🏼` reported that pull request 63 needs an upstream Laufey API 36 release, with `laufey#4` unreviewed, plus unresolved API questions (`url::Origin` versus `&[String]`) and Dodo-side tests and docs; see [Deno Desktop and Laufey](Deno_Desktop_and_Laufey.md). That evening `Tadda` said he was not clear, from the various comments, whether he needed to include fixes in his pull request, that he was available to make fixes if needed, and that he could see comments on Dodo's pull request side but was asking about the Laufey side, "which is, after all, where the real development is happening". No answer is in that capture. The answer came on 2026-12-16: `Sandeep Kumar Kuanar✌🏼` said the real work is on the Laufey side and `laufey#4` comes first, with Dodo pull request 63 needing no fixes until `laufey#4` merges and an API-36 release is cut. Asked by `daniellacosse` whether he intended to move his reviewing eyes to `laufey#4`, he said okay and that he would need more time, and `daniellacosse` told him to take as much as he needs.
 
+Later that evening the review produced changes rather than only a direction. `Tadda` pushed `f316867` to `laufey#4`, storing and comparing trusted origins as `url::Origin` while keeping the C ABI and public API string-based, and fixing `app://` host normalization with a test. On the sandboxed-document gap he and `Sandeep Kumar Kuanar✌🏼` settled on documenting it and tracking it separately: `Tadda` opened `laufey#7`, listed it under Known limitations in `laufey#4`, linked it from Dodo #63, and said `laufey#4` was ready for review as scoped. The details are in [Deno Desktop and Laufey](Deno_Desktop_and_Laufey.md).
+
 ## Where it stands
 
-The action and digest remain a proposal only: nothing was decided or built in the capture, and no owner is recorded. What the record does show, as of 2026-12-16, is the manual version of the same idea working once: a volunteer was pointed at the in-review column, picked the small items needing a second approval, and merged one of them the same day, while the desktop bindings item stayed blocked on its Laufey counterpart, with its direction settled and its review moved to `laufey#4`.
+The action and digest remain a proposal only: nothing was decided or built in the capture, and no owner is recorded. What the record does show, as of 2026-12-16, is the manual version of the same idea working once: a volunteer was pointed at the in-review column, picked the small items needing a second approval, and merged one of them the same day, while the desktop bindings item stayed blocked on its Laufey counterpart, with its direction settled, implemented in `laufey#4` the same evening, its known gap split into `laufey#7`, and `laufey#4` ready for review as scoped.
 
 ## Related
 
