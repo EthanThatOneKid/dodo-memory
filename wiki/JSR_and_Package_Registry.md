@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: JSR and the package registry
-schema:description: What the 2026-10-16 to 2026-10-21 #ende discussion recorded about JSR's rate limits, publishing quotas and stuck packages, whether Dodo should run its own registry, and who owns the standard library.
+schema:description: What the 2026-10-16 to 2026-10-21 #ende discussion recorded about JSR's rate limits, publishing quotas and stuck packages, whether Dodo should run its own registry, and who owns the standard library, plus the 2026-12-21 note on a static-asset caching fix.
 wazoo:source: dodo
 wiki:priority: medium
 ---
@@ -39,6 +39,10 @@ JSR is the package registry Deno's ecosystem publishes to, and it is where Ende 
 
 On 2026-10-30 a newcomer offered in `#brainstorm` to help maintain the standard library and official TypeScript packages. `daniellacosse` replied that the group has discussed sharing `@std` ownership with the `#ende` and `#andromeda` channels and pointed them there. That is the first record of anyone volunteering for the shared-standard-library idea; no owner has been named.
 
+## A static-asset caching fix (2026-12-21)
+
+On 2026-12-21 in `#general` `Doctor 🤖` said JSR should become more usable after [`jsr-io/jsr` pull request 1619](https://github.com/jsr-io/jsr/pull/1619) merges. Read through the GitHub API on 2026-12-23, that pull request, "fix: let browsers cache static assets" by `crowlKats`, had merged that day; its body says the load balancer had added `Vary: Cookie` to every frontend response and turned responses for logged-in users into `private, no-store`, static files included, and that hashed `/assets/*` files are now immutable.[^1] Whether that resolves the rate-limit complaints above is not in the capture; the fix is about browser caching of static assets, not the request limits `Doctor 🤖` described in October.
+
 ## Open questions
 
 - Whether JSR's pending-package and rate-limit problems are fixed or only worked around for a few scopes.
@@ -50,3 +54,7 @@ On 2026-10-30 a newcomer offered in `#brainstorm` to help maintain the standard 
 - [Ende](Ende_Runtime.md): publishes to JSR under `@ende`.
 - [Standard libraries and extensions](Std_Libraries_and_Extensions.md): the boundary this discussion led into.
 - [Sustaining the fork](Fork_Sustainability.md): who pays for shared infrastructure.
+
+## Sources
+
+[^1]: [`jsr-io/jsr` pull request 1619](https://github.com/jsr-io/jsr/pull/1619), "fix: let browsers cache static assets", read through the GitHub API on 2026-12-23: merged 2026-12-23T06:57:32Z, authored and merged by `crowlKats`, 9 files, +144/−14; its body describes the `Vary: Cookie` and `private, no-store` behaviour and the immutable hashed `/assets/*` files.

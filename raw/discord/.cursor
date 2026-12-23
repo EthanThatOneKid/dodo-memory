@@ -35,20 +35,6 @@
   "1580954880640815104": "1580958291629183220",
   "_pending": [
     {
-      "capture": "raw/discord/2026-12-21_dcwg-general.md",
-      "venue": "dcwg-general",
-      "messages": 11,
-      "offset": 0,
-      "stalls": 0
-    },
-    {
-      "capture": "raw/discord/2026-12-22_dcwg-general.md",
-      "venue": "dcwg-general",
-      "messages": 3,
-      "offset": 0,
-      "stalls": 0
-    },
-    {
       "capture": "raw/discord/2026-12-23_dcwg-general.md",
       "venue": "dcwg-general",
       "messages": 12,

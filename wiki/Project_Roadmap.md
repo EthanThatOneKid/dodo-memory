@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Dodo project roadmap
-schema:description: The now, near and far roadmap that daniellacosse posted to #roadmap on 2026-10-16 and last edited on 2026-10-28, with its owners, its out-of-scope list, and the triage board.
+schema:description: The now, near and far roadmap that daniellacosse posted to #roadmap on 2026-10-16 and last edited on 2026-10-28, with its owners, its out-of-scope list, the triage board, and his 2026-12-22 status on OSC acceptance and the first release.
 wazoo:source: dodo
 wiki:priority: high
 ---
@@ -128,6 +128,10 @@ Also on 2026-11-24 `lishaduck` asked whether it is worth switching the board fro
 `lishaduck` then suggested copying those issues into the appropriate repos so the group can generally control its backlog: there are four of them, three of which are bugs in desktop. `daniellacosse` agreed, as long as they link back to the original issue — the hope was to be able to go back to the original issue and inform people that the bug was fixed in Dodo, and they would lose continuity with any updates on the source ticket, but linking back would work there too. `lishaduck` said he would be happy to do it, and later the same day reported, "Filed those issues!" `daniellacosse` said he would give `lishaduck` write permissions sometime that day, and later sent the invite. Whether the copies were filed as Dodo issues or elsewhere is not in the capture.
 
 That promise ran into GitHub's permission model the same evening. `lishaduck` said he had organization permission to write to the board — enough to switch the Deno issues for the Dodo issues — but could not edit the status of `daniellacosse`'s issues, and did not think he had repository write access. In a thread `lishaduck` explained that organization members get the base permission set, which defaults to read, and laid out three options: set the base permission set to write, add people to individual repositories with whatever permissions, or create teams such as `@dodo/triage` and give those teams access to the appropriate repositories. `daniellacosse` said he is minimal-process until the group needs more and chose the first option, then reported the same evening, "done - base permission changed to write!"
+
+## OSC acceptance and the first release (2026-12-22)
+
+On 2026-12-22 in `#general`, answering `hazel`'s question about news on Deno moving into something or on forks, `daniellacosse` said the group is still waiting on news regarding the foundation, that it did get accepted into OSC, and that the first Dodo release will likely happen not too long after the holidays are over. He added that for that release there is a plan and he is, in his words, like 70% done, mainly held back by other stuff in his life, and that he thinks he should be able to lock in for a bit in January. The OSC acceptance is the fundraising item from the "Now" list above; the Dodo Collective had already been announced live on Open Source Collective on 2026-12-03, so the December 22 message restates that acceptance rather than dating it (see [Formalizing the community](Formalizing_the_Community.md)). The 70% figure, the post-holidays timing, and the January lock-in are `daniellacosse`'s estimates as of 2026-12-22, not a committed release date, and the foundation wait is recorded in [Foundation outreach and Bart's reply](Foundation_Outreach.md).
 
 ## Related
 

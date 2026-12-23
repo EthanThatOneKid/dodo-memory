@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno Desktop and Laufey
-schema:description: The 2026-10-16 to 2026-12-16 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate, his unreviewed Laufey fixes including tray icons, and the trusted-origins bindings fix waiting on Laufey API 36, with its origin API direction settled and implemented in laufey#4 on 2026-12-16 and the sandboxed-document gap split into laufey#7.
+schema:description: The 2026-10-16 to 2026-12-21 discussion of Deno Desktop's webview layer Laufey, a contributor's open fixes, whether to switch to wry, the licensing and CLA question, a competing fork, webview permissions, Denext's work against the triage board, CaptainLach's SpaceIDE desktop app with the CEF-versus-native-webview debate, his unreviewed Laufey fixes including tray icons, and the trusted-origins bindings fix waiting on Laufey API 36, with its origin API direction settled and implemented in laufey#4 on 2026-12-16, the sandboxed-document gap split into laufey#7, and the review of laufey#4 still stalled on 2026-12-21.
 wazoo:source: dodo
 wiki:priority: low
 ---
@@ -86,13 +86,17 @@ That is what happened. `Tadda` opened [`are-we-dodo-yet/laufey` issue 7](https:/
 
 On the Dodo side the remaining work narrowed the same evening. `Tadda` said #63 already has the Dodo-side wiring and docs, so after the Laufey release it needs the repoint, checksums, lockfile, and `flake.nix`, plus tests if wanted; that supersedes the earlier plan above to add the wiring and docs after the release. `Sandeep Kumar Kuanar✌🏼` agreed and asked for at least a basic test for the trusted-versus-untrusted origin wiring once API 36 is released. See [Facilitating pull request reviews](Facilitating_PR_Reviews.md) for the review exchange this closed out.
 
+## The laufey#4 review is stalled (2026-12-21)
+
+Five days later the review had not landed. On 2026-12-21 in `#general` `Tadda` asked whether the pull request side for Laufey and Dodo, the ones he handled, was stalled anywhere, and whether there was anything he needed to do or could help with. `Sandeep Kumar Kuanar✌🏼` answered that things are stalled, that it is not on `Tadda`, and asked for help reviewing [`are-we-dodo-yet/laufey` pull request 4](https://github.com/are-we-dodo-yet/laufey/pull/4) so it can be reviewed and merged. `Tadda` said he could help, while noting the person doing the development perhaps should not also be the one reviewing the code for the final assessment, and that he remains available. `CaptainLach` said he had promised to review it but had been too busy for a week or more to actually do that. `Sandeep Kumar Kuanar✌🏼` told `CaptainLach` to take his time, said he would look into the review himself, and suggested `Tadda` could instead pick up roadmap items, review other people's code, or give him assignments to look into as well. `Tadda` replied that there is one issue he has already started working on, and that for another one, to handle it in the most convenient way possible, he needs the issue currently under review to be approved; the capture does not name either issue. Read through the GitHub API on 2026-12-23, `laufey#4` was still open at head `f316867`, unchanged since 2026-12-16.[^9]
+
 ## Open questions
 
 - Whether Dodo keeps Laufey, forks it, or moves to `wry`.
 - Whether Dodo desktop apps use CEF or native webviews, and whether Laufey gains QtWebEngine support.
 - Whether a CLA is adopted, and whether Deno's pull requests can be applied given its CLA.
 - Whether `Tadda`'s fixes land in Laufey, Deno, or Dodo.
-- Whether `laufey#4`, ready for review as scoped on 2026-12-16, passes review and an API-36 release is cut, so Dodo pull request 63 can be repointed off the fork commit with its checksums, lockfile, and `flake.nix` updated and a trusted-versus-untrusted origin test added.
+- Whether `laufey#4`, ready for review as scoped on 2026-12-16 and still unreviewed and stalled on 2026-12-21, passes review and an API-36 release is cut, so Dodo pull request 63 can be repointed off the fork commit with its checksums, lockfile, and `flake.nix` updated and a trusted-versus-untrusted origin test added.
 - Whether the WebView2/WebKitGTK sandboxed-document and subframe gap in `laufey#7` is closed, and what macOS/iOS report for a sandboxed frame, which the issue says is not verified.
 
 ## Related
@@ -121,3 +125,5 @@ On the Dodo side the remaining work narrowed the same evening. `Tadda` said #63 
 [^7]: GitHub API, read 2026-12-16: [`are-we-dodo-yet/dodo` pull request 63](https://github.com/are-we-dodo-yet/dodo/pull/63), "fix(desktop): only trusted origins can call bindings", open, 6 files, +99/−13, its body placing the check in Laufey; [`are-we-dodo-yet/laufey` pull request 4](https://github.com/are-we-dodo-yet/laufey/pull/4), "feat: only dispatch JS calls from trusted origins", open, adding the sender URL as API 36.
 
 [^8]: GitHub API, read 2026-12-19: [`are-we-dodo-yet/laufey` issue 7](https://github.com/are-we-dodo-yet/laufey/issues/7), "Receipt check relies on the sender URL on WebView2 and WebKitGTK (sandboxed documents, subframes)", open, created 2026-12-16T22:52:54Z, its body stating the gaps predate `laufey#4`, CEF is not affected, macOS/iOS sandboxed-frame reporting is not verified, and a per-window init-script secret is a possible, unverified direction; [`are-we-dodo-yet/laufey` pull request 4](https://github.com/are-we-dodo-yet/laufey/pull/4), open, head `f316867`, its Known limitations naming the WebView2/WebKitGTK sender-URL gap as tracked in #7; [`are-we-dodo-yet/dodo` pull request 63](https://github.com/are-we-dodo-yet/dodo/pull/63), open.
+
+[^9]: GitHub API, read 2026-12-23: [`are-we-dodo-yet/laufey` pull request 4](https://github.com/are-we-dodo-yet/laufey/pull/4), "feat: only dispatch JS calls from trusted origins", open, not merged, head `f316867`, last updated 2026-12-16T23:00:11Z.

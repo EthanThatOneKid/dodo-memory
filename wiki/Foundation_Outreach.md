@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Foundation outreach and Bart's reply
-schema:description: The working group's contact with Deno's Bartek Iwańczuk from 2026-10-15 to 2026-10-28, what he said about a Deno foundation and about upstreaming fork changes, and how the group reacted, including whether Dodo should exist if a foundation does.
+schema:description: The working group's contact with Deno's Bartek Iwańczuk from 2026-10-15 to 2026-10-28, what he said about a Deno foundation and about upstreaming fork changes, and how the group reacted, including whether Dodo should exist if a foundation does, and the still-waiting status daniellacosse reported on 2026-12-22.
 wazoo:source: dodo
 wiki:priority: high
 ---
@@ -39,9 +39,13 @@ Read plainly, the reply promises nothing beyond willingness to take upstream pat
 - **Whether Dodo should exist.** `andy` said on 2026-10-28, "for now we're just a deno fork designed to be maintained, until a proper deno foundation exists," that he is not confident the foundation will pan out, and that if it does there is no point to Dodo. `daniellacosse` asked whether that is much ado about nothing and what scope Dodo has beyond what the core Deno team has committed to. Ethan (`Ethan:Print"Ethan";:GoTo Ethan`) said the worst case is that the Dodo fork is practice for perpetual maintenance by a working group or foundation, and that he expects many Dodo contributors to migrate into a Deno core working group once one exists. `daniellacosse` agreed, and added that Dodo has an opportunity to explore new ideas and bring what it learns to that group, perhaps as forks of Dodo.
 - **Dodo has no build.** `netop://ウィビ` wondered on 2026-10-28 why there is still no build when a rename across the board seems easy, and `daniellacosse` said CI issues also need attention. On 2026-10-26 he had said he would probably start pushing toward a Dodo release in a few days, and on 2026-10-27, "ugh we need a build." On 2026-10-30 he opened the first rename pull request toward one; as of 2026-10-31 it was still open. See [Dodo project roadmap](Project_Roadmap.md).
 
+## Still waiting (2026-12-22)
+
+On 2026-12-22 in `#general` `hazel` asked how it is going and whether there is any news on Deno moving into something or on forks going well. `daniellacosse` answered that the group is still waiting on news regarding the foundation. In the same reply he said the group did get accepted into OSC (Open Source Collective; the Dodo Collective had already been announced live there on 2026-12-03, see [Formalizing the community](Formalizing_the_Community.md)), and that the first Dodo release will likely happen not too long after the holidays, with a plan he put at about 70% done and an intention to lock in for a bit in January; see [Dodo project roadmap](Project_Roadmap.md). That 70% figure and the January timing are his estimates, not a committed date.
+
 ## Open questions
 
-- Whether a Deno foundation forms, who would be in it, and when. Nothing public beyond Bart's two comments says so.
+- Whether a Deno foundation forms, who would be in it, and when. Nothing public beyond Bart's two comments says so, and as of 2026-12-22 `daniellacosse` said the group was still waiting on foundation news.
 - Whether Dodo is an upstream playground or an independent fork, which `andy`, `daniellacosse`, and `netop://ウィビ` answered differently and the group has not ratified.
 - Who has authority to decide, which the group acknowledged is unclear. On 2026-11-19 Ethan opened a `#propose` thread on formalizing the community; see [Formalizing the community](Formalizing_the_Community.md).
 
