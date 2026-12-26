@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: TypeScript 7 and type-aware tooling
-schema:description: The 2026-10-17 to 2026-11-24 discussion of how a Deno fork keeps up with TypeScript 7, the Rust port tsrs, the sync-types decoupling proposal, and what type-aware linting needs, and why TypeScript upgrades fall outside Deno's promised maintenance.
+schema:description: The 2026-10-17 to 2026-11-24 discussion of how a Deno fork keeps up with TypeScript 7, the Rust port tsrs, the sync-types decoupling proposal, and what type-aware linting needs, and why TypeScript upgrades fall outside Deno's promised maintenance; plus Doctor's 2026-12-23 esbuild and rollup workaround for shared-memory wasm libraries and the 2026-12-24 proposal for TAP output from deno test.
 wazoo:source: dodo
 wiki:priority: low
 ---
@@ -42,12 +42,21 @@ His proposal instead was the `sync-types` work: it is not tied to the TypeScript
 
 In the same thread `SpaceMonkey` said TypeScript 7.1 is supposed to change the embeddability picture — "or that was the plan a few months ago" — and that in Denext he just runs it as a sidecar, linking [a gist](https://gist.github.com/nightness/662ebb2c211b00806ea9a925e3169e2b) describing how that is set up. He then said 7.1 was out that day, before correcting himself: nothing official yet. As of 2026-11-24, by his account, the newest version is the nightly `7.1.0-dev.20261124.1`, the RC tag still points at `7.0.1-rc`, and [the 7.1 milestone](https://github.com/microsoft/TypeScript/milestone/225) still has a few open items. None of that was checked here.
 
+## Bundling shared-memory wasm libraries with esbuild and rollup (2026-12-23)
+
+On 2026-12-23 in `#general` `Doctor 🤖` described hobby work on several wasm libraries that all share the same memory and stack, so they can call each other while remaining separate binaries. His bundling setup mixes two tools because, in his account, rollup has problems processing TypeScript files and esbuild has problems updating `import.meta.url` for dependencies: esbuild converts his local repo into a bundle keeping dependencies external, then rollup takes that bundle and updates the URLs for his wasm imports. He linked [`@doctor/memory` 0.0.5 on JSR](https://jsr.io/@doctor/memory@0.0.5) as the small repo that manages the shared memory and [BlackAsLight/zig_base64](https://github.com/BlackAsLight/zig_base64) as an example project using it. `netop://ウィビ` asked what kind of work it was; nobody in the capture proposed changing Dodo's own tooling because of it, and the linked projects were not read for this record.
+
+## TAP output for `deno test` (2026-12-24)
+
+On 2026-12-24 in `#brainstorm` `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` proposed that `deno test` should probably add a `--tap-path` option on top of the existing `--junit-path` option, because JUnit XML requires an XML parser that is not present natively in Deno derivatives, giving `DOMParser` as the example. It is a proposal only: no reply, issue, or implementation is in the capture, and whether `--junit-path` exists as described was not checked here.
+
 ## Open questions
 
 - Whether Dodo adopts TypeScript 7, a Rust port, or stays on Deno's current support, and when.
 - Whether type-aware linting is in scope. It is `lishaduck`'s interest, and nobody else weighed in.
 - Who owns the decision. `w` called it a decision item; nobody has taken it.
 - Who owns the `sync-types` work. `daniellacosse` said on 2026-11-24 he can update the ticket, but left it with no owner.
+- Whether `deno test` gains a `--tap-path` option alongside `--junit-path`, proposed on 2026-12-24 with no reply in the capture.
 
 ## Related
 

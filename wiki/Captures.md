@@ -8,7 +8,7 @@ wiki:priority: medium
 
 # Captures
 
-Everything in this memory is derived from the 145 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
+Everything in this memory is derived from the 144 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
 
 The repository is public, so these files are readable in place. The same files are also served verbatim by this site under the repository's `raw/` path, so the evidence travels with the pages that cite it.
 
@@ -156,7 +156,6 @@ The repository is public, so these files are readable in place. The same files a
 - [Discord #general — 2026-12-23](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-23_dcwg-general.md): Append-only capture of #general from 2026-12-23T05:43:20Z to 2026-12-23T13:24:10Z, pulled from the Discord REST API. 12 messages, 4 participants.
 - [Discord #brainstorm — 2026-12-24](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-24_dcwg-brainstorm.md): Append-only capture of #brainstorm from 2026-12-24T08:46:43Z to 2026-12-24T08:46:43Z, pulled from the Discord REST API. 1 messages, 1 participants.
 - [Discord #general — 2026-12-24](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-24_dcwg-general.md): Append-only capture of #general from 2026-12-24T18:55:40Z to 2026-12-25T02:08:15Z, pulled from the Discord REST API. 2 messages, 2 participants.
-- [Discord #general — 2026-12-25](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-25_dcwg-general.md): Append-only capture of #general from 2026-12-25T21:02:07Z to 2026-12-25T23:22:50Z, pulled from the Discord REST API. 6 messages, 2 participants.
 
 ## Pasted briefs
 
@@ -205,6 +204,6 @@ The repository is public, so these files are readable in place. The same files a
 - [Snapshot release action](Snapshot_Release_Action.md): daniellacosse's 2026-11-22 #propose thread on a manually-run snapshot release action for Dodo: separate the TypeScript that builds and signs the binary, build signed dated snapshots as GitHub releases named 'Dodo Snapshot <date> <ref>', and a possible install script; plus a 2026-11-29 #general note that binary publishing is waiting on his laptop's return, and a 2026-12-03 note that the laptop is back but he is busy until the weekend.
 - [Standard libraries and extensions](Std_Libraries_and_Extensions.md): The 2026-10-16
 - [Sustaining the fork](Fork_Sustainability.md): The 2026-10-12
-- [TypeScript 7 and type-aware tooling](TypeScript_7_and_Tooling.md): The 2026-10-17 to 2026-11-24 discussion of how a Deno fork keeps up with TypeScript 7, the Rust port tsrs, the sync-types decoupling proposal, and what type-aware linting needs, and why TypeScript upgrades fall outside Deno's promised maintenance.
+- [TypeScript 7 and type-aware tooling](TypeScript_7_and_Tooling.md): The 2026-10-17 to 2026-11-24 discussion of how a Deno fork keeps up with TypeScript 7, the Rust port tsrs, the sync-types decoupling proposal, and what type-aware linting needs, and why TypeScript upgrades fall outside Deno's promised maintenance; plus Doctor's 2026-12-23 esbuild and rollup workaround for shared-memory wasm libraries and the 2026-12-24 proposal for TAP output from deno test.
 - [V8 snapshots in deno compile](V8_Snapshots_in_Deno_Compile.md): CaptainLach's 2026-11-29 pull request 54, 'feat: compile to snapshot', extending deno compile to embed executed code in a V8 snapshot, and the 2026-11-30 #general discussion of what can and cannot be snapshotted, why it stays an advanced feature, and the 200ms versus 4s startup it gave his desktop app; plus the 2026-12-08 #general discussion, where he reported a 5s-to-42ms production gain and the group worked through the snapshot mechanics, the wasm limits, and a possible compliance linter.
 - [WebGPU and LLM Performance](WebGPU_and_LLM_Performance.md): Claims and discussions about using WebGPU compute shaders for iOS performance and running LLMs, including challenges and architectural suggestions.

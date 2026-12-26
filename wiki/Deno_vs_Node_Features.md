@@ -1,7 +1,7 @@
 ---
 "@type": schema:TechArticle
 schema:name: Deno versus Node features
-schema:description: The 2026-10-16 #propose thread asking whether the group should keep developing Deno or push its best features into Node.js, and the argument that Deno is a developer-experience product rather than a feature checklist.
+schema:description: The 2026-10-16 #propose thread asking whether the group should keep developing Deno or push its best features into Node.js, the argument that Deno is a developer-experience product rather than a feature checklist, the fly-leaf Deno-API layer on other runtimes through its 2026-12-23 landing page, and SpaceMonkey's 2026-12-23 claim that Denext passes Node.js's own test suite.
 wazoo:source: dodo
 wazoo:thread: "1560790338480906290"
 wiki:priority: medium
@@ -57,6 +57,8 @@ Asked by `Ooker` whether this means the program calls another process and the ru
 
 On 2026-12-01 in `#general` the same participant shared the full documentation for the package, now version 0.0.5, describing it as "a subset of various Deno APIs implemented on Node.js, Bun, Ant and Porffor". Ant is a runtime name new to this record: nothing in the capture says what it is, and it was not checked here. The version had moved from 0.0.2 on 2026-11-24; see [Community and press reaction](Community_and_Press_Reaction.md) for the earlier shares.
 
+On 2026-12-23 in `#general` `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` said the fly-leaf landing page at [gh.ltgc.cc/fly-leaf](https://gh.ltgc.cc/fly-leaf/) is done and that they would work on the rest soon, warning readers not to assume Node.js globals will work at all if they load it. That warning is consistent with the layer's premise above: Deno APIs are provided while Node.js globals are not. The page itself was not read for this record, and `Doctor 🤖`'s only reply in the capture was `Deno.exit(1);`.
+
 ### Subprocess spawn errors: synchronous in Deno, asynchronous in Node (2026-12-05)
 
 On 2026-12-05 in `#brainstorm`, `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` linked the `process/common.mjs` file of their `ltgcgo/octavia` project (lines 44–225) and said they had to mimic a `which` variant on Node.js just to attempt to recreate the Deno API shape without crashing. The `which` mimic follows the `Deno.which` proposal from the day before; see [Deno fork options and naming](Deno_Fork_Options.md).
@@ -74,6 +76,10 @@ In `#general` on 2026-11-10, `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調�
 `𐑛𐑦𐑕𐑣𐑸𐑥𐑩𐑯𐑦 | 最不調和の伝播者 | 異議の元素` added that Ende removed the Node.js timer objects, so it returns plain web timer numbers that work with `Deno.unrefTimer`, and that the compatibility layer they are writing forces numbers precisely to avoid relying on Node.js conventions. They said they look forward to the Dodo fix nonetheless.
 
 On 2026-11-17 in `#general` `CaptainLach` said he had finished the fix, linking [`are-we-dodo-yet/dodo` pull request 23, "fix: handle timer tracking in core"](https://github.com/are-we-dodo-yet/dodo/pull/23) by CertainLach. He said Deno used two separate `activeTimers` maps, one for `ext/node` and one for `ext/web`, which caused a discrepancy when trying to use timer ids obtained from `ext/node` timers, and that the new implementation is "a little bit more than I planned, because nodejs still wants its methods to be called," but is "more fair with regard to system/non-system timer separation". A review `SpaceMonkey` posted on the pull request, read 2026-11-18 and noted as written by Claude at his request, agreed the one-map shape is right but raised a concern: system timers become reachable from user code, since a stray `clearTimeout(n)` could now close or unref an internal Node system timer. Whether that concern was addressed is not in the record.
+
+## Denext and Node.js's own test suite (2026-12-23)
+
+On 2026-12-23 in `#general` `SpaceMonkey` announced that he had "finished Node.js for Deno," linking the [Brainwires/deno release `denext-runtime-v3.0.0-denext.52`](https://github.com/Brainwires/deno/releases/tag/denext-runtime-v3.0.0-denext.52). The release embed in the capture describes it as denext's Deno fork 3.0.0-denext.52, the patched Deno Desktop runtime and CLI built from upstream Deno 2.9.8 plus denext's patches. The rest is `SpaceMonkey`'s claim, not checked here: that Node.js v26.15.1's own test suite confirms the result, including `known_issues` that Node itself does not pass yet, that it therefore runs Node better than the latest Node.js release, and that he added Lean 4 formal verification so critical invariants are mathematically proven rather than spot-checked. He tagged another participant, named in the capture only by user id, suggesting they might like to look at it for Dodo. No reply is in the capture, and nothing in it says whether any of this work is proposed for Dodo itself; see [Deno Desktop and Laufey](Deno_Desktop_and_Laufey.md) for Denext's earlier overlap with the group's work.
 
 ## Trust and governance
 
