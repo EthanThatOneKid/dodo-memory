@@ -8,7 +8,7 @@ wiki:priority: medium
 
 # Captures
 
-Everything in this memory is derived from the 148 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
+Everything in this memory is derived from the 149 captures below. They are reproduced verbatim, including Discord handles, message timestamps, and the parts where people disagree with each other, because a record that only keeps the conclusions cannot be checked.
 
 The repository is public, so these files are readable in place. The same files are also served verbatim by this site under the repository's `raw/` path, so the evidence travels with the pages that cite it.
 
@@ -158,6 +158,7 @@ The repository is public, so these files are readable in place. The same files a
 - [Discord #general — 2026-12-24](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-24_dcwg-general.md): Append-only capture of #general from 2026-12-24T18:55:40Z to 2026-12-25T02:08:15Z, pulled from the Discord REST API. 2 messages, 2 participants.
 - [Discord #general — 2026-12-25](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-25_dcwg-general.md): Append-only capture of #general from 2026-12-25T21:02:07Z to 2026-12-25T23:22:50Z, pulled from the Discord REST API. 6 messages, 2 participants.
 - [Discord #general — 2026-12-27](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-27_dcwg-general.md): Append-only capture of #general from 2026-12-27T18:05:22Z to 2026-12-27T22:23:31Z, pulled from the Discord REST API. 3 messages, 3 participants.
+- [Discord #ende — 2026-12-31](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-31_dcwg-ende-2.md): Append-only capture of #ende from 2026-12-31T19:34:21Z to 2026-12-31T20:08:48Z, pulled from the Discord REST API. 8 messages, 2 participants.
 - [Discord #ende — 2026-12-31](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-31_dcwg-ende.md): Append-only capture of #ende from 2026-12-31T13:51:55Z to 2026-12-31T13:51:55Z, pulled from the Discord REST API. 1 messages, 1 participants.
 - [Discord #general — 2026-12-31](https://EthanThatOneKid.github.io/dodo-memory/raw/discord/2026-12-31_dcwg-general.md): Append-only capture of #general from 2026-12-31T18:54:36Z to 2027-01-01T15:39:05Z, pulled from the Discord REST API. 42 messages, 4 participants.
 
